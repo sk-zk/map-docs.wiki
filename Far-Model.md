@@ -14,11 +14,10 @@ Item file: aux
 <strong><code>struct kdop_item</code></strong>
 </td>
 <td>
-See [[kDOP item]].
-
-Flags:
-
-0: Water reflection 
+<p>See [[kDOP item]].</p>
+<p>Flags:<br>
+Bit 0: Water reflection<br>
+Bit 1: Use map items<br>
 </td>
 </tr>
 
