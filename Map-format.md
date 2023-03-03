@@ -21,8 +21,8 @@ Each sector has a size of 4000×4000 units (1 unit = 1 meter) and consists of th
 The .snd and .layer files are optional.
 
 ## Data types
-Strings in this format are UTF8-encoded Pascal strings with a uint64 length prefix.
+Strings in this format are UTF8-encoded Pascal strings with a uint64 length prefix (you know, in case you need a sign with more than four billion characters on it one day).
 
-A [[token]] is an 8-byte type which contains a string of up to 12 characters from a limited charset. It's used as an identifier throughout the Prism engine.
+A [[token]] is an 8-byte type which contains a string of up to 12 characters from a limited character set. It's used as an identifier throughout the Prism engine.
 
 The other data types should be self-explanatory.
