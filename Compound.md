@@ -18,14 +18,12 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
-
-Flags:
-
-Bit 0: Water reflection  
-Bit 1: Ignore cut planes  
-Bit 4: No collision  
-Bit 5: No shadows  
+<p>See [[kDOP item]].</p>
+<p>Flags:<br>
+Bit 0: Water reflection<br>
+Bit 1: Ignore cut planes<br>
+Bit 4: No collision<br>
+Bit 5: No shadows<br>
 Bit 6: No mirror reflection
 </td></tr>
 
