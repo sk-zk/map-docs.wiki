@@ -29,7 +29,7 @@ Name of the company.
 <strong><code>token city_name</code></strong>
 </td><td>
 <p>The city this company is in, as defined in <code>/def/city.sii</code>.</p>
-<p>If the company is not inside a [[City]] item, the game will complain about it: "Company at position x;y;z is not inside city area".</p>
+<p>If the company is not inside a [[City]] item, the game will display the error message "Company at position x;y;z is not inside city area".</p>
 </td></tr>
 
 <tr><td>
