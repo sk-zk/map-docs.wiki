@@ -24,6 +24,9 @@ Flags:
 
 Bit 0: Water reflection  
 Bit 1: Ignore cut planes  
+Bit 4: No collision  
+Bit 5: No shadows  
+Bit 6: No mirror reflection
 </td></tr>
 
 <tr><td>
