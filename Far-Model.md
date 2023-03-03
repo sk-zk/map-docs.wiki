@@ -37,7 +37,7 @@ Flags:
 <strong><code>u32 model_count</code></strong>
 </td>
 <td>
-Amount of models (max. 5).
+Amount of models. It appears that, as of 1.46 (map version 896), there is no longer a limit on how many models you can add to one Far Model item.
 </td>
 </tr>
 
