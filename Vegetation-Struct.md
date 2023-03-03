@@ -31,7 +31,15 @@ Cutoff point for high poly models, multiplied by 10.
 <strong><code>u8 scale_type</code></strong>
 </td><td>
 <p>Scale of vegetation models.</p>
-<p>0 = 80% to 120%; 1 = 60% to 100%; 2 = 50% to 80%; 3 = 100% to 140%.</p>
+<p>0 = 80% to 120%<br>
+1 = 60% to 100%<br>
+2 = 50% to 80%<br>
+3 = 100% to 140%<br>
+4 = 35% to 50%<br>
+5 = 100%<br>
+6 = 80%<br>
+7 = 60%
+</p>
 </td></tr>
 
 <tr><td>
