@@ -37,6 +37,8 @@ Bit 1: Use map items<br>
 </td>
 <td>
 Amount of models. It appears that, as of 1.46 (map version 896), there is no longer a limit on how many models you can add to one Far Model item.
+
+If "Use map items" is true, this field is 0.
 </td>
 </tr>
 
@@ -68,11 +70,23 @@ Scale of the model.
 
 <tr>
 <td>
+<strong><code>u32 children_count</code><br>
+<code>u64 child_uid</code><b>&nbsp;(repeated)</b></strong>
+</td>
+<td>
+UIDs of referenced map items parented by this Far Model.
+
+If "Use map items" is true, <code>children_count</code> is 0.
+</td>
+</tr>
+
+<tr>
+<td>
 <strong><code>u32 node_count</code><br>
 <code>array_u64 node_uids</code></strong>
 </td>
 <td>
-UIDs of the nodes of the item. The first entry is the node of this Far Model item itself, the others are the model nodes.
+UIDs of the nodes of the item. The first entry is the node of this Far Model item itself, the others are the model nodes (if "Use map items" is false).
 </td>
 </tr>
 
