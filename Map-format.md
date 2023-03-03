@@ -12,11 +12,11 @@ The content of a map is divided into individual sectors stored in a subfolder wi
 Each sector has a size of 4000×4000 units (1 unit = 1 meter) and consists of these files:
 
 * the [[.base, .aux and .snd|base, aux and snd]] files, which contain the items and nodes of the sector.
- The structure of all three files is identical; the only difference is which item types they contain
+ The structure of all three files is identical; the only difference is which item types they contain.
 * the [[.data|data]] file, which contains the cosmetic stuff for [[Road]] and [[Prefab]]
- items specifically
-* the [[.desc|desc]] file, which describes the sector itself
-* and the [[.layer|layer]] file, which stores editor layers.
+ items specifically.
+* the [[.desc|desc]] file, which describes the sector itself.
+* the [[.layer|layer]] file, which stores editor layers.
 
 The .snd and .layer files are optional.
 
