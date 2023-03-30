@@ -14,21 +14,16 @@ Item file: base
 <strong><code>struct kdop_item</code></strong>
 </td>
 <td>
-See [[kDOP item]].
-
-Flags:
-
-Bit 0-7:  Hide for zoom level 0-7 respectively
-
-Byte 1: [[DLC guard]]  
-
-Byte 2: Overlay type.  
-&nbsp;&nbsp;&nbsp;&nbsp;0 - Road name: item will display an image;  
-&nbsp;&nbsp;&nbsp;&nbsp;1 - Parking: item will display a rest area symbol;  
-&nbsp;&nbsp;&nbsp;&nbsp;2 - City name: item will display the name of a city like a City item;  
-&nbsp;&nbsp;&nbsp;&nbsp;4 - User text: item will display user text
-
-Bit 19: Secret overlay
+<p>See [[kDOP item]].</p>
+<p>Flags:<br>
+<p>Bits 0-7:  Hide for zoom level 0-7 respectively</p>
+<p>Byte 1: [[DLC guard]]</p>
+<p>Byte 2: Overlay type.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;0 - Road name: item will display an image;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;1 - Parking: item will display a rest area symbol;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;2 - City name: item will display the name of a city like a City item;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;4 - User text: item will display user text</p>
+<p>Bit 19: Secret overlay</p>
 </td>
 </tr>
 
