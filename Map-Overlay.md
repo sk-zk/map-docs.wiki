@@ -23,6 +23,7 @@ Item file: base
 &nbsp;&nbsp;&nbsp;&nbsp;1 - Parking: item will display a rest area symbol;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2 - City name: item will display the name of a city like a City item;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;4 - User text: item will display user text</p>
+&nbsp;&nbsp;&nbsp;&nbsp;16 - Landmark: (?) </p>
 <p>Bit 19: Secret overlay</p>
 </td>
 </tr>
