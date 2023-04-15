@@ -31,7 +31,7 @@ Unit name of the hinge model, as defined in <code>/def/world/hinge.sii</code>.
 <tr><td>
 <strong><code>token model_look_name</code></strong>
 </td><td>
-Look of the model, I guess
+Look of the model.
 </td></tr>
 
 <tr><td>
