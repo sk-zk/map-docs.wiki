@@ -74,6 +74,7 @@ Bit 25: Right -> railings -> double-sided
 Bit 26: Left -> railings -> center part only  
 Bit 27: Right -> railings -> center part only  
 Bit 28: GPS avoid
+Bit 31: Center -> No detail vegetation
 </td></tr>
 
 <tr><td>
