@@ -12,15 +12,14 @@ Item file: base
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
+<p>See [[kDOP item]].</p>
 
-Flags:
-
-Bit 0: One side only  
-Bit 1: Rotated limits  
-Byte 2: Start node angle as sbyte; divided by 3; must be between -180 and 180.  
-Byte 3: End node angle; same as above.
-
+<p>Flags:<br>
+Bit 0: One side only<br> 
+Bit 1: Rotated limits<br> 
+Byte 2: Start node angle as sbyte; divided by 3; must be between -180° and 180°.<br>
+Byte 3: End node angle; same as above.<br>
+</p>
 <tr><td>
 <strong><code>u32 node_count</code></strong><br>
 <strong><code>array_u64 node_uids</code></strong>
