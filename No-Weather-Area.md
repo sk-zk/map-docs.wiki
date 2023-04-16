@@ -20,20 +20,19 @@ No flags for this item as far as I'm aware.
 <strong><code>float width</code></strong><br>
 <strong><code>float height</code></strong>
 </td><td>
-Width and height of the area. Multiplied by 2.
+Width and height of the area in meters. Multiplied by 2.
 </td></tr>
 
 <tr><td>
 <strong><code>s32 fog_mask_preset_id</code></strong>
 </td><td>
 
-Changes fog behavior within the area.
-
-0 = no change  
-1 = Indoor  
-2 = Tunnel  
-3 = Overpass  
-4 = Open area
+Changes fog behavior within the area.    
+&nbsp;&nbsp;&nbsp;&nbsp;0: no change  
+&nbsp;&nbsp;&nbsp;&nbsp;1: Indoor  
+&nbsp;&nbsp;&nbsp;&nbsp;2: Tunnel  
+&nbsp;&nbsp;&nbsp;&nbsp;3: Overpass  
+&nbsp;&nbsp;&nbsp;&nbsp;4: Open area
 </td></tr>
 
 <tr><td>
