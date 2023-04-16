@@ -66,7 +66,7 @@ Stretches the scheme along the path. For some buildings, this stretches the mode
 <strong><code>array_float building_height_offsets</code></strong>
 </td><td>
 <p>Defines offsets for individual elements of the building.</p>
-<p>Offsets are applied to elements in order. For instance, if you want the third element to have an offset of 5, the content of the list should be [0, 0, 5].</p>
+<p>Offsets are applied to elements in order. For instance, if you want the third element to have an offset of 5, the content of the array should be [0, 0, 5].</p>
 <p>The editor uses this for the "Snap to ground" tool.</p>
 </td></tr>
 
