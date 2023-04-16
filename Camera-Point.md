@@ -12,10 +12,10 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
+<p>See [[kDOP item]].</p>
 
-Flags:  
-None.
+<p>Flags:<br> 
+None.</p>
 </td></tr>
 
 <tr><td>
