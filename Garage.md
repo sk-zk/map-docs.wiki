@@ -16,9 +16,9 @@ Item file: base
 </td><td>
 See [[kDOP item]].
 
-Flags:
-
+<p>Flags:<br>
 Bit 31: Always 1.
+</p>
 </td>
 </tr>
 
