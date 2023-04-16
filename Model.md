@@ -13,25 +13,25 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
+<p>See [[kDOP item]].</p>
 
-Flags:
-
-Bit 0: Left hand traffic  
-Bit 1: Water reflection  
-Bit 2: Ignore cut planes  
-Bit 3: No model hookups  
-
-Bits 4 and 5: LOD  
-&nbsp;&nbsp;&nbsp;&nbsp;0 = Dynamic (default)  
-&nbsp;&nbsp;&nbsp;&nbsp;1 = LOD from 100m  
-&nbsp;&nbsp;&nbsp;&nbsp;2 = LOD from 200m
-
-Bit 12: Detail vegetation  
-Bit 13: No collision  
-Bit 14: No shadows  
-Bit 15: No mirror reflection  
+<p>Flags:<br>
+Bit 0: Left hand traffic  <br>
+Bit 1: Water reflection  <br>
+Bit 2: Ignore cut planes  <br>
+Bit 3: No model hookups  <br>
+<br>
+Bits 4 and 5: LOD  <br>
+&nbsp;&nbsp;&nbsp;&nbsp;0: Dynamic (default)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;1: LOD from 100 m<br>
+&nbsp;&nbsp;&nbsp;&nbsp;2: LOD from 200 m<br>
+<br>
+Bit 12: Detail vegetation  <br>
+Bit 13: No collision  <br>
+Bit 14: No shadows  <br>
+Bit 15: No mirror reflection  <br>
 Bit 17: Hide terrain
+</p>
 </td></tr>
 
 <tr><td>
