@@ -12,26 +12,26 @@ The item has a base part and a data part.
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
+<p>See [[kDOP item]].</p>
 
-Flags:
-
-Bit 0: Tunnel    
-Bit 1: Custom semaphores    
-Bit 2: No collision    
-Bit 5: Secret  
-Bit 16: No boundary    
-Bit 17: Hide in UI map    
-Bit 18: State border (unused)  
-Bit 21: No activation  
-Bit 22: Left hand traffic  
-Bit 23: No detail vegetation  
-Bit 24: Water reflection  
-Bit 25: Ferry entrance  
-Bit 26: Ignore cut planes  
-Bit 27: No AI vehicles  
-Bit 29: Low poly vegetation  
-Bit 30: No terrain shadows  
+<p>Flags:<br>
+Bit 0: Tunnel   <br> 
+Bit 1: Custom semaphores    <br>
+Bit 2: No collision    <br>
+Bit 5: Secret  <br>
+Bit 16: No boundary    <br>
+Bit 17: Hide in UI map    <br>
+Bit 18: State border (unused)  <br>
+Bit 21: No activation  <br>
+Bit 22: Left hand traffic  <br>
+Bit 23: No detail vegetation  <br>
+Bit 24: Water reflection  <br>
+Bit 25: Ferry entrance  <br>
+Bit 26: Ignore cut planes  <br>
+Bit 27: No AI vehicles  <br>
+Bit 29: Low poly vegetation  <br>
+Bit 30: No terrain shadows
+</p>
 </td></tr>
 
 <tr><td>
