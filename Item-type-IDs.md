@@ -1,7 +1,7 @@
 The map format uses the following item IDs:
 
 * [[Terrain]] = 0x01 (1)
-* [[Building]] = 0x02 (2)
+* [[Buildings]] = 0x02 (2)
 * [[Road]] = 0x03 (3)
 * [[Prefab]] = 0x04 (4)
 * [[Model]] = 0x05 (5)
