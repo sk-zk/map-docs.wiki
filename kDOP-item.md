@@ -34,7 +34,7 @@ Despite the semantics, this is the main flag field for every item type, with eac
 <tr><td>
 <strong><code>u8 view_dist</code></strong>
 </td><td>
-View distance of the item in meters, divided by 10. Default is 400m. The maximum the game will let you use is 1500m.
+View distance of the item in meters, divided by 10. Default is 400 m. The maximum the game will let you use is 1500 m.
 </td></tr>
 
 </table>
