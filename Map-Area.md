@@ -14,20 +14,17 @@ Item file: base
 <strong><code>struct kdop_item</code></strong>
 </td>
 <td>
-See [[kDOP item]].
+<p>See [[kDOP item]].</p>
 
-Flags:
-
-Bit 0:  Draw over  
-Bit 1:  Draw outline  
-Bit 3:  Type of map area:  
-&nbsp;&nbsp;&nbsp;&nbsp;0 - Visual for color tiles in the minimap  
-&nbsp;&nbsp;&nbsp;&nbsp;1 - Navigation for marking entrance of big rest areas etc.  
-Bit 4: Secret area
-
+<p>Flags:<br>
+Bit 0:  Draw over<br>
+Bit 1:  Draw outline  <br>
+Bit 3:  Type of map area:<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;0: Visual for color tiles in the minimap  <br>
+&nbsp;&nbsp;&nbsp;&nbsp;1: Navigation for marking entrance of big rest areas etc.<br>  
+Bit 4: Secret area<br>
 Byte 1: [[DLC guard]]
-
-
+</p>
 </td>
 </tr>
 
@@ -47,9 +44,11 @@ Byte 1: [[DLC guard]]
 <strong><code>u32 color</code></strong>
 </td>
 <td>
-Color of highlighted area in GPS navigation and UI map.  
-
-0 - Road; 1 - Light; 2 - Dark; 3 - Green.
+Color of highlighted area in GPS navigation and UI map.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;0: Road<br>
+&nbsp;&nbsp;&nbsp;&nbsp;1: Light<br>
+&nbsp;&nbsp;&nbsp;&nbsp;2: Dark<br>
+&nbsp;&nbsp;&nbsp;&nbsp;3: Green
 </td>
 </tr>
 
