@@ -17,9 +17,9 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
+<p>See [[kDOP item]].</p>
 
-Flags: ?
+<p>Flags: ?</p>
 </td></tr>
 
 <tr><td>
