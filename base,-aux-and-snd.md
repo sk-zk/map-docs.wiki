@@ -1,5 +1,18 @@
 The .base, .aux and .snd files contain the items and nodes of a sector. The structure of all three files is identical; the only difference is which item types they contain.
 
+<p><strong>.base</strong> contains the following item types:<br>
+[[Bus Stop]], [[City]], [[Company]], [[Cut Plane]], [[Cutscene]], [[Ferry]], [[Garage]], [[Map Area]], 
+[[Map Overlay]], [[Prefab]], [[Road]], [[Service]], [[Sign]] (if it has a traffic rule), 
+[[Traffic Area]], [[Trajectory]], [[Trigger]], [[Visibility Area]].</p>
+
+<p><strong>.aux</strong> contains the following item types:<br>
+[[Animated Model]], [[Bezier Patch]], [[Buildings]], [[Camera Path]], [[Camera Point]], [[Compound]], [[Curve]], 
+[[Far Model]], [[Hinge]], [[Hookup]], [[Model]], [[Mover]], [[No Weather Area]],
+[[Sign]] (if it doesn't have a traffic rule), [[Terrain]], [[Walker]].</p>
+
+<p><strong>.snd</strong> contains the following item types:<br>
+[[Sound]]</p>
+
 The .snd file is optional. The other two must be present even if one of them contains no items.
 
 ## Structure
@@ -21,22 +34,7 @@ See [[Header]].
 <strong><code>u32 item_count</code></strong><br>
 <strong><code>array_struct&nbsp;items</code></strong>
 </td><td>
-<p>Contains the items of the sector.</p>
-
-<p><strong>.base</strong> contains the following item types:<br>
-[[Bus Stop]], [[City]], [[Company]], [[Cut Plane]], [[Cutscene]], [[Ferry]], [[Garage]], [[Map Area]], 
-[[Map Overlay]], [[Prefab]], [[Road]], [[Service]], [[Sign]] (if it has a traffic rule), 
-[[Traffic Area]], [[Trajectory]], [[Trigger]], [[Visibility Area]].</p>
-
-<p><strong>.aux</strong> contains the following item types:<br>
-[[Animated Model]], [[Bezier Patch]], [[Buildings]], [[Camera Path]], [[Camera Point]], [[Compound]], [[Curve]], 
-[[Far Model]], [[Hinge]], [[Hookup]], [[Model]], [[Mover]], [[No Weather Area]],
-[[Sign]] (if it doesn't have a traffic rule), [[Terrain]], [[Walker]].</p>
-
-<p><strong>.snd</strong> contains the following item types:<br>
-[[Sound]]</p>
-
-<p>Each entry starts with a [[kDOP item]] followed by item-specific data.</p>
+Contains the items of the sector. Each entry starts with a [[kDOP item]] followed by item-specific data.
 </td></tr>
 
 <tr><td>
