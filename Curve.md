@@ -12,22 +12,22 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
+<p>See [[kDOP item]].</p>
 
-Flags:
-
-Bit 0: Water reflection  
-Bit 1: Ignore cut planes  
-Bit 2: No collision  
-Bit 3: Invert geometry  
-Bit 4: Stepped geometry  
-Bit 5: Perlin noise  
-Bit 6: No shadows  
-Bit 7: No mirror reflection  
-Bit 16 to 19: Color variant, 1-indexed. 0 means the curve doesn't have any.  
-Bit 20: Low poly vegetation  
-Bit 21: Use linear path  
-Bit 22: Detail vegetation  
+<p>Flags:
+Bit 0: Water reflection<br>
+Bit 1: Ignore cut planes  <br>
+Bit 2: No collision  <br>
+Bit 3: Invert geometry  <br>
+Bit 4: Stepped geometry  <br>
+Bit 5: Perlin noise  <br>
+Bit 6: No shadows  <br>
+Bit 7: No mirror reflection  <br>
+Bit 16 to 19: Color variant, 1-indexed. 0 means the curve doesn't have any<br>
+Bit 20: Low poly vegetation  <br>
+Bit 21: Use linear path  <br>
+Bit 22: Detail vegetation
+</p>
 </td></tr>
 
 <tr><td>
@@ -51,8 +51,7 @@ UIDs of
 <tr><td>
 <strong><code>float length</code></strong>
 </td><td>
-Cached length of the segment.<br><br>
-The maximum length of a curve segment is 1000m.
+Cached length of the segment. The maximum length of a curve segment is 1000 m.
 </td></tr>
 
 <tr><td>
@@ -70,7 +69,7 @@ Stretches the model along the path.
 <tr><td>
 <strong><code>float scale</code></strong>
 </td><td>
-Scale of the model. Doesn't affect vegetation models.
+Scale of the model. Does not affect vegetation models.
 </td></tr>
 
 <tr><td>
@@ -115,8 +114,10 @@ Look of the .pmd, if applicable.
 <strong><code>u32 height_offset_count</code></strong><br>
 <strong><code>array_float&nbsp;height_offsets</code></strong>
 </td><td>
-With this, you can set offsets for individual elements of the curve.<br><br>
-Offsets are applied to elements in order, so if you want the third element to have an offset of 5, for example, the content of the list should be [0; 0; 5].<br><br>
+Defines offsets for individual elements of the building.
+
+Offsets are applied to elements in order. For instance, if you want the third element to have an offset of 5, the content of the array should be [0, 0, 5].
+
 The editor uses this for the "Snap to ground" tool.
 </td></tr>
 
