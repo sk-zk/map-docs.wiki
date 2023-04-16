@@ -12,28 +12,27 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
+<p>See [[kDOP item]].</p>
 
-Flags:
-
-Bit 0: Use curved path  
-Bit 1: Active during day  
-Bit 2: Active during night  
-Bit 3: Bounce at end  
-Bit 4: Follow dir  
-Bit 5: Water reflection  
-Bit 6: Ignore cut planes  
-
-Bit 9: Don't use sound  
-Bit 10: Active during nice weather  
-Bit 11: Active during bad weather  
-Bit 12: Prefer nonmovable animation  
-Bit 13: Uniform item placement  
-Bit 14: Keep orientation on bounce  
-
-Removed flags:  
-Bit 7: Ignore bounding volume  
+<p>Flags:<br>
+Bit 0: Use curved path  <br>
+Bit 1: Active during day  <br>
+Bit 2: Active during night  <br>
+Bit 3: Bounce at end  <br>
+Bit 4: Follow dir  <br>
+Bit 5: Water reflection  <br>
+Bit 6: Ignore cut planes  <br>
+Bit 9: Don't use sound  <br>
+Bit 10: Active during nice weather  <br>
+Bit 11: Active during bad weather  <br>
+Bit 12: Prefer nonmovable animation  <br>
+Bit 13: Uniform item placement  <br>
+Bit 14: Keep orientation on bounce  <br>
+<br>
+Removed flags:  <br>
+Bit 7: Ignore bounding volume  <br>
 Bit 8: Pedestrian
+</p>
 </td></tr>
 
 <tr><td>
@@ -46,7 +45,7 @@ List of tags.
 <tr><td>
 <strong><code>token mover_model</code></strong><br>
 </td><td>
-Unit name of the model .
+Unit name of the model.
 </td></tr>
 
 <tr><td>
