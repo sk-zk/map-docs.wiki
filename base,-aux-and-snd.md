@@ -50,7 +50,7 @@ Contains the [[nodes|Node]] of the items in this file.
 </td><td>
 <p>If there are any items in the file which are parented by a [[visibility area]], and that area is set to "Show objects" (items are only rendered if the camera is inside the area), those items' UIDs are cached here.</p>
 <p>The UID reference is written to the sector of the items, not the area.</p>
-<p>Each item's UID will only be written once, even if its is parented by multiple areas.</p>
+<p>Each item's UID will only be written once, even if it is parented by multiple areas.</p>
 </td></tr>
 
 </table>
