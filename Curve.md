@@ -14,7 +14,7 @@ Item file: aux
 </td><td>
 <p>See [[kDOP item]].</p>
 
-<p>Flags:
+<p>Flags:<br>
 Bit 0: Water reflection<br>
 Bit 1: Ignore cut planes  <br>
 Bit 2: No collision  <br>
