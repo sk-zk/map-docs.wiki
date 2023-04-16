@@ -1,8 +1,8 @@
-A container type which groups multiple aux items into a single item, with an additional parent node to which they are tethered.
+A container type which groups multiple .aux items into a single item, with an additional parent node to which they are tethered. The nodes of the compounded items are also contained within this compound item rather than the regular node array at the end of the file.
 
-The editor only allows items of the same type to be compounded. I've yet to check what happens if a compound with multiple item types is loaded.
-
-The nodes of the compounded items are also contained within this compound item rather than the regular node array at the end of the file.
+The editor does not allow signs to be added to compounds, but signs without traffic rules can be added externally and the game will handle it without issues.  
+Likewise, the editor requires a compound to consist of at least two items, but a compound of only one item is supported (though somewhat pointless) if created externally.  
+A compound which contains a .base item will crash the game.
 
 Item ID: 0x28 (40)  
 Item file: aux
