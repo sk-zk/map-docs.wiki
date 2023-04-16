@@ -12,12 +12,12 @@ Item file: base
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
+<p>See [[kDOP item]].</p>
 
-Flags:
-
-Bit 0: Don't show in UI map  
-Bit 1: Don't trigger visit
+<p>Flags:<br>
+Bit 0: Don't show in UI map<br>
+Bit 1: Don't trigger visit<br>
+</p>
 </td></tr>
 
 <tr><td>
