@@ -14,11 +14,11 @@ Item file: base
 <tr><td>
 <strong><code>struct&nbsp;kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
+<p>See [[kDOP item]].</p>
 
-Flags:
-
+<p>Flags:<br>
 Bit 31: Always 1.
+</p>
 </td></tr>
 
 <tr><td>
