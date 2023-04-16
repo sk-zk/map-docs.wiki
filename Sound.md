@@ -18,7 +18,9 @@ See [[kDOP item]].
 
 Flags:  
 Bits 0-2: Sound type.  
-0 = 3D sound; 1 = Ambient area; 2 = Reverb area.
+&nbsp;&nbsp;&nbsp;&nbsp;0: 3D sound  
+&nbsp;&nbsp;&nbsp;&nbsp;1: Ambient area  
+&nbsp;&nbsp;&nbsp;&nbsp;2: Reverb area
 </td></tr>
 
 <tr><td>
