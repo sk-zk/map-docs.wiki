@@ -1,6 +1,6 @@
 Current DLC guard values:
 
-## In ETS2
+## Euro Truck Simulator 2
 * 1 = East
 * 2 = Scandinavia
 * 3 = France
@@ -17,7 +17,7 @@ Current DLC guard values:
 * 14 = Baltic and Russia
 * 15 = Krone
 
-## In ATS
+## American Truck Simulator
 * 1 = Nevada
 * 2 = Arizona
 * 3 = New Mexico
