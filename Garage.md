@@ -14,7 +14,7 @@ Item file: base
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]].
+<p>See [[kDOP item]].</p>
 
 <p>Flags:<br>
 Bit 31: Always 1.
