@@ -12,20 +12,21 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]].
+<p>See [[kDOP item]].</p>
 
-Flags:
-
-Bit 0: Ignore cut planes  
-Bit 1: Water reflection  
-Bit 2-3: Noise power. 0 = 100%; 1 = 50%; 2 = 0%.  
-Bit 4: No detail vegetation  
-Bit 5: Low poly vegetation  
-Bit 6: No collision  
-Bit 7: No terrain shadows  
-Bit 8: Inner vegetation sphere space  
-Bit 9: Smooth detail vegetation  
+<p>Flags:<br>
+Bit 0: Ignore cut planes<br>
+Bit 1: Water reflection<br>
+Bit 2-3: Noise power<br>
+&nbsp;&nbsp;&nbsp;&nbsp;0 = 100%; 1 = 50%; 2 = 0%<br>
+Bit 4: No detail vegetation<br>
+Bit 5: Low poly vegetation<br>
+Bit 6: No collision<br>
+Bit 7: No terrain shadows<br>
+Bit 8: Inner vegetation sphere space<br>
+Bit 9: Smooth detail vegetation<br>
 Bit 10: No vegetation collision
+</p>
 </td></tr>
 
 <tr><td>
