@@ -35,7 +35,8 @@ Not sure what this does. Seems to change with each editor session.
 <tr><td>
 <strong><code>float4 position</code></strong>
 </td><td>
-Start position. This field doesn't use global coords and I haven't yet figured out how to translate between them.
+Start position. This field doesn't use global coords<br>
+and I haven't yet figured out how to translate between them.
 </td></tr>
 
 <tr><td>
@@ -56,19 +57,19 @@ Don't know. Always 0xB2C0C0DE (2998976734)?
 <tr><td>
 <strong><code>float time_compression_normal</code></strong>
 </td><td>
-Sets the map scale outside cities.
+Sets the map scale outside [[City]] areas.
 </td></tr>
 
 <tr><td>
 <strong><code>float time_compresion_city</code></strong>
 </td><td>
-Sets the map scale inside cities.
+Sets the map scale inside [[City]] areas.
 </td></tr>
 
 <tr><td>
 <strong><code>u8 europe_map_ui_corrections</code></strong>
 </td><td>
-Boolean. Is enabled in <code>europe.mbd</code>. Nobody seems to know what this does exactly but
+Boolean. Is enabled in <code>europe.mbd</code>. Nobody seems to know definitively what this does, but
 I'm guessing it might be related to Britain having a different scale in ETS2.
 </td></tr>
 
