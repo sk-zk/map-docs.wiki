@@ -14,3 +14,4 @@ The map format version for recent versions of the games.
 |893|1.44&ndash;1.45 beta|
 |895|1.45|
 |896|1.46|
+|898|1.47|
