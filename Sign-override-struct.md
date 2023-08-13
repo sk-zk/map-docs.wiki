@@ -16,7 +16,7 @@ The ID of the sign item being changed, as defined by its <code>sign_board_templa
 <tr><td>
 <strong><code>token area_name</code></strong>
 </td><td>
-The name of the sign area that is being changed (e.g. "ml7"), as defined by its <code>sign_template_board_binding</code>.
+The name of the sign area that is being changed (e.g. <code>ml7</code>), as defined by its <code>sign_template_board_binding</code>.
 </td></tr>
 
 <tr><td>
@@ -36,14 +36,14 @@ The name of the sign area that is being changed (e.g. "ml7"), as defined by its 
 <tr><td>
 <strong><code>u16 type</code></strong>
 </td><td>
-Data type.
 
-* 1 = sbyte  
-* 2 = int32  
-* 3 = uint32  
-* 4 = float  
-* 5 = string  
-* 6 = uint64  
+Data type.  
+&nbsp;&nbsp;&nbsp;&nbsp;1: sbyte  
+&nbsp;&nbsp;&nbsp;&nbsp;2: int32   
+&nbsp;&nbsp;&nbsp;&nbsp;3: uint32  
+&nbsp;&nbsp;&nbsp;&nbsp;4: float  
+&nbsp;&nbsp;&nbsp;&nbsp;5: string  
+&nbsp;&nbsp;&nbsp;&nbsp;6: uint64  
 </td></tr>
 
 <tr><td>
@@ -64,13 +64,9 @@ Sign text can be formatted with a subset of HTML tags.
 
 The following tags are currently found in the defs, though other supported tags may exist:
 
-<strong><code>&lt;br&gt;</code></strong>
+<strong><code>&lt;br&gt;</code></strong> - For line breaks.
 
-For line breaks.
-
-<strong><code>&lt;sub&gt;</code> and <code>&lt;sup&gt;</code></strong>
-
-Subscript and superscript.<br>
+<strong><code>&lt;sub&gt;</code> and <code>&lt;sup&gt;</code></strong> - Subscript and superscript.<br>
 This tag has the optional attribute `scale` for setting the relative scale of the text, where 1 means no change, values less than 1 are smaller, and values greater than 1 are bigger than regular text.
 
 </td></tr>
