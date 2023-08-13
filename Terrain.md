@@ -110,7 +110,7 @@ Terrain profile and coefficient.
 <strong><code>token right_prev_profile</code></strong><br>
 <strong><code>float right_prev_profile_coef</code></strong>
 </td><td>
-Profile and coeffictient for the <em>previous</em> terrain in the chain.
+Profile and coefficient for the <em>previous</em> terrain in the chain.
 
 Not sure why this is cached here, but terrains won't generate properly
 if it's just left blank.
