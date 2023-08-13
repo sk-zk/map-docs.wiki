@@ -1,4 +1,4 @@
-Parameters for procedurally placed generation. In some items, not all fields are present.
+Parameters for procedurally placed vegetation. In some items, not all fields are present.
 
 ## Structure
 
@@ -30,16 +30,16 @@ Cutoff point for high poly models, multiplied by 10.
 <tr><td>
 <strong><code>u8 scale_type</code></strong>
 </td><td>
-<p>Scale of vegetation models.</p>
-<p>0 = 80% to 120%<br>
-1 = 60% to 100%<br>
-2 = 50% to 80%<br>
-3 = 100% to 140%<br>
-4 = 35% to 50%<br>
-5 = 100%<br>
-6 = 80%<br>
-7 = 60%
-</p>
+Scale of vegetation models.
+
+&nbsp;&nbsp;&nbsp;&nbsp;0: 80% to 120%  
+&nbsp;&nbsp;&nbsp;&nbsp;1: 60% to 100%  
+&nbsp;&nbsp;&nbsp;&nbsp;2: 50% to 80%  
+&nbsp;&nbsp;&nbsp;&nbsp;3: 100% to 140%  
+&nbsp;&nbsp;&nbsp;&nbsp;4: 35% to 50%  
+&nbsp;&nbsp;&nbsp;&nbsp;5: 100%  
+&nbsp;&nbsp;&nbsp;&nbsp;6: 80%  
+&nbsp;&nbsp;&nbsp;&nbsp;7: 60% 
 </td></tr>
 
 <tr><td>
