@@ -18,6 +18,7 @@
   * [[Far Model]]
   * [[Ferry]]
   * [[Garage]]
+  * [[Gate]]
   * [[Hinge]]
   * [[Hookup]]
   * [[Map Area]]
