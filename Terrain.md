@@ -14,18 +14,25 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]].
+<p>See [[kDOP item]].</p>
 
-Flags:
+Flags:  
+Bits 0-1: Right -> terrain noise  
+&nbsp;&nbsp;&nbsp;&nbsp;0: 100%  
+&nbsp;&nbsp;&nbsp;&nbsp;1: 50%  
+&nbsp;&nbsp;&nbsp;&nbsp;2: 0%  
 
-Bit 0 and 1: Right -> terrain noise  
-0 = 100%; 1 = 50%; 2 = 0%.
+Bits 2-3: Right -> terrain transition  
+&nbsp;&nbsp;&nbsp;&nbsp;0: 16  
+&nbsp;&nbsp;&nbsp;&nbsp;1: 8  
+&nbsp;&nbsp;&nbsp;&nbsp;2: 4  
+&nbsp;&nbsp;&nbsp;&nbsp;3: 32
 
-Bit 2 and 3: Right -> terrain transition  
-0 = 16; 1 = 8; 2 = 4; 3 = 32.
-
-Bit 4 and 5: Step size  
-0 = 4m; 1 = 16m; 2 = 12m; 3 = 2m
+Bits 4-5: Step size  
+&nbsp;&nbsp;&nbsp;&nbsp;0: 4 m  
+&nbsp;&nbsp;&nbsp;&nbsp;1: 16 m  
+&nbsp;&nbsp;&nbsp;&nbsp;2: 12 m  
+&nbsp;&nbsp;&nbsp;&nbsp;3: 2 m   
 
 Bit 6: Right -> Vegetation collision  
 Bit 7: Water reflection  
@@ -38,8 +45,8 @@ Bit 13: Low poly vegetation
 Bit 14: Ignore cut planes  
 Bit 16: No terrain shadows  
 Bit 18: Smooth detail vegetation  
-Bit 24 and 25: Left -> terrain noise  
-Bit 26 and 27: Left -> terrain transition  
+Bits 24-25: Left -> terrain noise  
+Bits 26-27: Left -> terrain transition  
 Bit 28: Left -> vegetation collision  
 Bit 29: Left -> no detail vegetation  
 </td></tr>
@@ -66,7 +73,7 @@ Cached length of the terrain segment. See [[Polyline item]].
 
 The minimum length of a terrain is step size / 2.
 
-The maximum length of a terrain is 99999m.
+The maximum length of a terrain is 99999 m.
 </td></tr>
 
 <tr><td>
@@ -89,7 +96,7 @@ Railing model and its offset, multiplied by 100. This is <strong>repeated three 
 <tr><td>
 <strong><code>u16 right_terrain_size</code></strong>
 </td><td>
-Terrain size, multiplied by 10. Maximum size is 6500.
+Terrain size, multiplied by 10. The maximum size is 6500.
 </td></tr>
 
 <tr><td>
