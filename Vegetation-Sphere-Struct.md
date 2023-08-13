@@ -25,6 +25,7 @@ The radius of the sphere.
 <tr><td>
 <strong><code>u32&nbsp;type</code></strong>
 </td><td>
+
 The vegetation modifier to apply inside the sphere.  
 &nbsp;&nbsp;&nbsp;&nbsp;1: No vegetation  
 &nbsp;&nbsp;&nbsp;&nbsp;2: Low poly vegetation  
