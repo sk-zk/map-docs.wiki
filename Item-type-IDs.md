@@ -34,3 +34,4 @@ The map format uses the following item IDs:
 * [[Cutscene]] = 0x2E (46)
 * [[Hookup]] = 0x2F (47)
 * [[Visibility Area]] = 0x30 (48)
+* [[Gate]] = 0x31 (49)
