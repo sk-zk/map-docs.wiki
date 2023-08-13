@@ -17,17 +17,25 @@ See [[kDOP item]].
 
 Flags:
 
-Bits 0 and 1: Left -> terrain noise   
-Bits 2 and 3: Right -> terrain noise    
-&nbsp;&nbsp;&nbsp;&nbsp;0 = 100%; 1 = 50%; 2 = 0%.
+Bits 0-1: Left -> terrain noise   
+Bits 2-3: Right -> terrain noise    
+&nbsp;&nbsp;&nbsp;&nbsp;0: 100%  
+&nbsp;&nbsp;&nbsp;&nbsp;1: 50%  
+&nbsp;&nbsp;&nbsp;&nbsp;2: 0%  
 
-Bits 4 and 5: Left -> terrain transition  
-Bits 6 and 7: Right -> terrain transition  
-&nbsp;&nbsp;&nbsp;&nbsp;0 = 16; 1 = 8; 2 = 4; 3 = 32.
+Bits 4-5: Left -> terrain transition  
+Bits 6-7: Right -> terrain transition  
+&nbsp;&nbsp;&nbsp;&nbsp;0: 16  
+&nbsp;&nbsp;&nbsp;&nbsp;1: 8  
+&nbsp;&nbsp;&nbsp;&nbsp;2: 4  
+&nbsp;&nbsp;&nbsp;&nbsp;3: 32
 
-Bits 8 and 9: Left -> sidewalk size  
-Bits 10 and 11: Right -> sidewalk size  
-&nbsp;&nbsp;&nbsp;&nbsp;This is for the legacy system. 0 = 8m; 1 = 4m; 2 = 2m; 3 = 0m.
+Bits 8-9: Left -> sidewalk size  
+Bits 10-11: Right -> sidewalk size  
+&nbsp;&nbsp;&nbsp;&nbsp;0: 8 m  
+&nbsp;&nbsp;&nbsp;&nbsp;1: 4 m  
+&nbsp;&nbsp;&nbsp;&nbsp;2: 2 m  
+&nbsp;&nbsp;&nbsp;&nbsp;3: 0 m  
 
 Bit 12: Right -> vegetation collision  
 Bit 13: Left -> vegetation collision  
@@ -159,8 +167,8 @@ The UIDs of the backward and forward nodes of the road.
 <strong><code>float length</code></strong>
 </td><td>
 <p>Cached length of the road segment. See [[Polyline item]].</p>
-<p>The minimum length of a road is >0.4m for Superfine, 1.25m for High Poly, and 3.75m for normal resolution.
-The maximum length of a road is 1000m.</p>
+<p>The minimum length of a road is >0.4 m for Superfine, 1.25 m for High Poly, and 3.75 m for normal resolution.
+The maximum length of a road is 1000 m.</p>
 </td></tr>
 
 </table>
@@ -260,8 +268,7 @@ Vegetation density, multiplied by 10.
 <tr><td>
 <strong><code>u8 center_veg_scale</code></strong>
 </td><td>
-<p>Scale of vegetation models.</p>
-<p>0 = 80% to 120%; 1 = 60% to 100%; 2 = 50% to 80%; 3 = 100% to 140%.</p>
+Scale of vegetation models. See [[Vegetation struct]] for possible values.
 </td></tr>
 
 <tr><td>
