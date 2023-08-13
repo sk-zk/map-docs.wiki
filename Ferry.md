@@ -17,7 +17,8 @@ Item file: base
 <p>See [[kDOP item]].</p>
 
 <p>Flags:<br>
-Bit 0: Train transport</p>
+Bit 0: Train transport<br>
+Bit 1: Cutscene</p>
 </td></tr>
 
 <tr><td>
