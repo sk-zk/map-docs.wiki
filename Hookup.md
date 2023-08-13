@@ -32,7 +32,7 @@ Bits 12-13: Spawn probability
 &nbsp;&nbsp;&nbsp;&nbsp;1: 25%  
 &nbsp;&nbsp;&nbsp;&nbsp;2: 50%  
 &nbsp;&nbsp;&nbsp;&nbsp;3: 75%  
-Bits 12-13: Model detail  
+Bits 16-17: Model detail  
 &nbsp;&nbsp;&nbsp;&nbsp;0: Default  
 &nbsp;&nbsp;&nbsp;&nbsp;1: Average  
 &nbsp;&nbsp;&nbsp;&nbsp;2: Low  
