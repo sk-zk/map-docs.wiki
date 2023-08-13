@@ -23,6 +23,7 @@ Bit 2: No shadows
 Bit 3: No mirror reflections  
 Bit 4: Low poly only  
 Bit 5: No physics  
+Bit 6: Fixed seed  
 Bits 8-9: Node alignment  
 &nbsp;&nbsp;&nbsp;&nbsp;0: None  
 &nbsp;&nbsp;&nbsp;&nbsp;1: Front  
