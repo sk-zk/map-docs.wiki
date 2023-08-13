@@ -16,6 +16,10 @@ Current DLC guard values:
 * 13 = Russia *(shelved Heart of Russia DLC)*
 * 14 = Baltic and Russia
 * 15 = Krone
+* 16 = West Balkans
+* 17 = West Balkans and East
+* 18 = West Balkans and Black Sea
+* 19 = Feldbinder
 
 ## American Truck Simulator
 * 1 = Nevada
