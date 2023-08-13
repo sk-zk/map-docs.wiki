@@ -60,7 +60,7 @@ For template signs, this is the name of the template, as defined in <code>/def/s
 <tr><td>
 <strong><code>struct sign_override</code></strong>
 </td><td>
-<p>Changed attributes of the template, such as the text content or position of an element. Only exists in the file if the above <code>override_template</code> is not empty.</p>
+<p>Modified attributes of the template, such as the text content or position of an element. Only exists in the file if the above <code>override_template</code> is not empty.</p>
 
 <table>
 
