@@ -1,6 +1,6 @@
 A relic from previous SCS games. According to [their wiki](https://modding.scssoft.com/wiki/Documentation/Engine/Game_data#World_definitions), it's "[c]urrently unused. It defined object that could be placed on map and be swung by player truck e.g. swing doors."
 
-In the editor, this item can be selected and placed, but trying to open the properties dialog will cause it to crash.
+As of 1.47, this item has finally been removed from the drop-down menu in the editor. Previously, it was possible to add Hinge items to the map, but attempting to open their property dialog would cause the editor to crash.
 
 Item ID: 0x0D (13)  
 Item file: aux
