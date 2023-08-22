@@ -41,7 +41,7 @@ UID of the node of the item.
 <strong><code>u32 action_count</code><br>
 <code>array_struct actions</code></strong>
 </td><td>
-List of actions, see [[Action Parameters Struct]].
+Defines the cutscene to play using the same data structure as a [[Trigger]]; see [[Action Parameters Struct]].
 </td></tr>
 
 </table>
