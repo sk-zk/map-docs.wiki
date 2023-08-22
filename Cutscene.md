@@ -1,0 +1,47 @@
+Item ID: 0x2E (46)  
+Item file: base
+
+## Structure
+
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+
+See [[kDOP item]].  
+
+Flags:  
+Bits 0-2: Cutscene type.  
+&nbsp;&nbsp;&nbsp;&nbsp;0: Viewpoint  
+&nbsp;&nbsp;&nbsp;&nbsp;1: Game event  
+&nbsp;&nbsp;&nbsp;&nbsp;2: Map scene  
+Bit 28: Secret viewpoint  
+</td></tr>
+
+<tr><td>
+<strong><code>u32 tags_count</code></strong><br>
+<strong><code>array_token item_tags</code></strong><br>
+</td><td>
+Tags.
+</td></tr>
+
+<tr><td>
+<strong><code>u64 node_uid</code></strong>
+</td><td>
+UID of the node of the item.
+</td></tr>
+
+<tr><td>
+<strong><code>u32 action_count</code><br>
+<code>array_struct actions</code></strong>
+</td><td>
+List of actions, see [[Action Parameters Struct]].
+</td></tr>
+
+</table>
