@@ -26,7 +26,7 @@ Default values are (0,0) and (4000,4000).
 <tr><td>
 <strong><code>u32 flags</code></strong>
 </td><td>
-Sectors have flags apparently, but I don't know if there are any in use, and if yes, what they are.
+Sectors have flags apparently, but no sector in `europe.mbd` currently has any.
 </td></tr>
 
 <tr><td>
