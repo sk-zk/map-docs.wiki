@@ -96,9 +96,25 @@ This number is an index for the ppd file, not the node list above.
 <strong><code>array_struct node_infos</code></strong>
 </td><td>
 <strong>Repeated for each node:</strong><br>
-<strong><code>token ter_profile</code></strong><br>
-<strong><code>float ter_profile_coef</code></strong><br>
-Terrain profile and coefficient for the terrain assigned to this node.
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>token ter_profile</code></strong>
+</td><td>
+Terrain profile for the terrain assigned to this node.
+</td></tr>
+
+<tr><td>
+<strong><code>float ter_profile_coef</code></strong>
+</td><td>
+Terrain coefficient.
+</td></tr>
+</table>
 </td></tr>
 
 <tr><td>
@@ -153,11 +169,22 @@ See [[Vegetation sphere struct]].
 <tr><td>
 <strong><code>array_struct corners</code></strong>
 </td><td>
-<p>Corner models:</p>
-<p><strong><code>token corner_model</code></strong><br>
-<strong><code>token corner_variant</code></strong><br>
-<strong><code>token corner_look</code></strong></p>
 <p><strong>Repeated 6 times</strong>, regardless of how many nodes or corners the prefab has.</p>
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>token corner_model</code></strong><br>
+<strong><code>token corner_variant</code></strong><br>
+<strong><code>token corner_look</code></strong>
+</td><td>
+The corner model and its variant and look.
+</td></tr>
+</table>
 </td></tr>
 
 <tr><td>
