@@ -12,14 +12,12 @@ Item file: base if the sign has a traffic rule associated with it; aux otherwise
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]].
+<p>See [[kDOP item]].</p>
 
-Flags:
-
+Flags:  
 Bit 24: Follow road direction  
 Bit 26: Water reflection  
 Bit 27: Ignore cut planes
-
 </td></tr>
 
 <tr><td>
