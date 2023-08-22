@@ -17,7 +17,7 @@ Item file: aux
 <p>Flags:<br>
 Bit 0: Ignore cut planes<br>
 Bit 1: Water reflection<br>
-Bit 2-3: Noise power<br>
+Bits 2-3: Noise power<br>
 &nbsp;&nbsp;&nbsp;&nbsp;0: 100%<br>
 &nbsp;&nbsp;&nbsp;&nbsp;1: 50%<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2: 0%<br>
