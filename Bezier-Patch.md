@@ -41,8 +41,8 @@ The positions of the 4x4 control points of the item, relative to its center.
 <strong><code>u16 x_tess</code></strong><br>
 <strong><code>u16 z_tess</code></strong>
 </td><td>
-<p>Amount of terrain quad columns and rows of the generated terrain (minus one, so setting it to 4, for example, will generate 5).</p>
-<p>The maximum value is 250.</p>
+Amount of terrain quad columns and rows of the generated terrain (minus one, so setting it to 4, for example, will generate 5).<br>
+The maximum value is 250.
 </td></tr>
 
 <tr><td>
@@ -73,8 +73,8 @@ List of vegetation spheres. See [[Vegetation sphere struct]].
 <tr><td>
 <strong><code>struct quad_info</code></strong>
 </td><td>
-Terrain data. See [[Quad info struct]]. <code>size_x</code> and <code>size_y</code> correspond to 
-<code>x_tess</code> + 1 and <code>z_tess</code> + 1.
+Terrain data; see [[Quad info struct]].<br>
+<code>size_x</code> and <code>size_y</code> correspond to <code>x_tess</code> + 1 and <code>z_tess</code> + 1.
 </td></tr>
 
 
