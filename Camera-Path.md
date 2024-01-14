@@ -34,23 +34,23 @@ The UIDs of the nodes of this path.
 </td></tr>
 
 <tr><td>
-<strong><code>u32 track_nodes_count</code></strong><br>
-<strong><code>array_u64 track_node_uids</code></strong>
+<strong><code>u32&nbsp;track_nodes_count</code></strong><br>
+<strong><code>array_u64&nbsp;track_node_uids</code></strong>
 </td><td>
 The UIDs of the track point nodes of this path, if used.
 </td></tr>
 
 <tr><td>
-<strong><code>u32 curve_control_nodes_count</code></strong><br>
-<strong><code>array_u64 curve_control_node_uids</code></strong>
+<strong><code>u32&nbsp;curve_control_nodes_count</code></strong><br>
+<strong><code>array_u64&nbsp;curve_control_node_uids</code></strong>
 </td><td>
 The UIDs of the curve control nodes of this path. If any of them are not in their default positions, all of them get a separate map node and
 are referenced here.
 </td></tr>
 
 <tr><td>
-<strong><code>u32 keyframe_count</code></strong><br>
-<strong><code>array_struct keyframe_states</code></strong>
+<strong><code>u32&nbsp;keyframe_count</code></strong><br>
+<strong><code>array_struct&nbsp;keyframe_states</code></strong>
 </td><td>
 
 Keyframes of the path; one per node. The keyframe struct looks as follows (<code>edit_save_text</code> does not write any names for them):
