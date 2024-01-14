@@ -70,8 +70,8 @@ Scale of the model.
 
 <tr>
 <td>
-<strong><code>u32&nbsp;children_count</code><br>
-<code>u64&nbsp;child_uid</code>&nbsp;<b>(repeated)</b>&nbsp;</strong>
+<strong><code>u32&nbsp;children_count</code></strong><br>
+<strong><code>u64&nbsp;child_uid</code>&nbsp;<b>(repeated)</b>&nbsp;</strong>
 </td>
 <td>
 UIDs of referenced map items parented by this Far Model.
