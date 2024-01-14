@@ -75,7 +75,7 @@ Scale of the model. Does not affect vegetation models.
 <tr><td>
 <strong><code>float fixed_step</code></strong>
 </td><td>
-Specifies at which intervals to repeat the model segment.
+If not 0, forces the model to repeat every <i>n</i> meters, overriding the default.
 </td></tr>
 
 <tr><td>
