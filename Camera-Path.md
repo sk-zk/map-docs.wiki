@@ -15,13 +15,104 @@ Item file: aux
 <p>See [[kDOP item]].</p>
 
 <p>Flags:<br>
+none.
 </p>
 </td></tr>
 
 <tr><td>
-<strong><code>bla</code></strong>
+<strong><code>u32 tags_count</code></strong><br>
+<strong><code>array_token item_tags</code></strong>
 </td><td>
-todo
+Tags.
+</td></tr>
+
+<tr><td>
+<strong><code>u32 node_count</code></strong><br>
+<strong><code>array_u64 node_uids</code></strong>
+</td><td>
+The UIDs of the nodes of this path.
+</td></tr>
+
+<tr><td>
+<strong><code>u32 track_nodes_count</code></strong><br>
+<strong><code>array_u64 track_node_uids</code></strong>
+</td><td>
+The UIDs of the track point nodes of this path, if used.
+</td></tr>
+
+<tr><td>
+<strong><code>u32 curve_control_nodes_count</code></strong><br>
+<strong><code>array_u64 curve_control_node_uids</code></strong>
+</td><td>
+The UIDs of the curve control nodes of this path. If any of them are not in their default positions, all of them get a separate map node and
+are referenced here.
+</td></tr>
+
+<tr><td>
+<strong><code>u32 keyframe_count</code></strong><br>
+<strong><code>array_struct keyframe_states</code></strong>
+</td><td>
+
+Keyframes of the path; one per node. The keyframe struct looks as follows (<code>edit_save_text</code> does not write any names for them):
+
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>s32</code></strong>
+</td><td>
+Easing function to use for speed changes
+</p>
+</td></tr>
+
+<tr><td>
+<strong><code>s32</code></strong>
+</td><td>
+Easing function to use for rotation changes
+</p>
+</td></tr>
+
+<tr><td>
+<strong><code>float</code></strong>
+</td><td>
+Speed coefficient
+</p>
+</td></tr>
+
+<tr><td>
+<strong><code>float</code></strong>
+</td><td>
+Keyframe FOV
+</p>
+</td></tr>
+
+<tr><td>
+<strong><code>float3</code></strong>
+</td><td>
+Position of the first control point
+</p>
+</td></tr>
+
+<tr><td>
+<strong><code>float3</code></strong>
+</td><td>
+Position of the second control point
+</p>
+</td></tr>
+</table>
+
+Unlike what you'd expect, the control point positions stored here are not the positions of the backward and forward points of the node, but rather the forward point of node n and the backward point of node n+1.
+
+</td></tr>
+
+<tr><td>
+<strong><code>float camera_speed</code></strong><br>
+</td><td>
+Camera speed.
 </td></tr>
 
 </table>
