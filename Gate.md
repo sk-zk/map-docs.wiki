@@ -47,7 +47,7 @@ Up to two trigger points. There are always two of these structs in the file, reg
 </thead>
 
 <tr><td>
-<strong><code>string trigger_unit_name</code></strong>
+<strong><code>string&nbsp;trigger_unit_name</code></strong>
 </td><td>
 Full unit name of the trigger.<br>
 Set to an empty string if unused.
