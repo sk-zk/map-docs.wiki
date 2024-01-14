@@ -58,7 +58,7 @@ Seed. Affects schemes that use vegetation.
 <tr><td>
 <strong><code>float stretch_coef</code></strong>
 </td><td>
-Stretches the scheme along the path. For some buildings, this stretches the model; for others, it places the elements further apart.
+Stretches the scheme along the path. For some buildings, this stretches the model; for others, it places the elements further apart. Defaults to 1.
 </td></tr>
 
 <tr><td>
