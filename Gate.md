@@ -35,7 +35,7 @@ UID of the node of this item, followed by the UID(s) of the node(s) of the trigg
 </td></tr>
 
 <tr><td>
-<strong><code>struct activation_point_unit</code></strong>
+<strong><code>struct&nbsp;activation_point_unit</code></strong>
 </td><td>
 
 Up to two trigger points. There are always two of these structs in the file, regardless of how many are used.
