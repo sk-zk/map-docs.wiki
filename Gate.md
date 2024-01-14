@@ -23,7 +23,7 @@ Bits 0-1: Gate type.<br>
 </td></tr>
 
 <tr><td>
-<strong><code>token gate_model_unit_name</code></strong>
+<strong><code>token&nbsp;gate_model_unit_name</code></strong>
 </td><td>
 Unit name of the model, as defined in <code>/def/world/gate_model.sii</code>.
 </td></tr>
