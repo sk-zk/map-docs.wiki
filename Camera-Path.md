@@ -65,14 +65,14 @@ Keyframes of the path; one per node. The keyframe struct looks as follows (<code
 <tr><td>
 <strong><code>s32</code></strong>
 </td><td>
-Easing function to use for speed changes
+[[Easing function|Keyframe easing function enum]] to use for speed changes
 </p>
 </td></tr>
 
 <tr><td>
 <strong><code>s32</code></strong>
 </td><td>
-Easing function to use for rotation changes
+[[Easing function|Keyframe easing function enum]] to use for rotation changes
 </p>
 </td></tr>
 
@@ -105,7 +105,7 @@ Position of the second control point
 </td></tr>
 </table>
 
-Unlike what you'd expect, the control point positions stored here are not the positions of the backward and forward points of the node, but rather the forward point of node n and the backward point of node n+1.
+Unlike what you'd expect, the control point positions stored here are not the positions of the backward and forward control points of node _n_, but rather the forward point of node _n_ and the backward point of node _n_+1.
 
 </td></tr>
 
