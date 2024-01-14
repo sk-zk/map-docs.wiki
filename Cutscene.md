@@ -21,6 +21,7 @@ Bits 0-2: Cutscene type.
 &nbsp;&nbsp;&nbsp;&nbsp;0: Viewpoint  
 &nbsp;&nbsp;&nbsp;&nbsp;1: Game event  
 &nbsp;&nbsp;&nbsp;&nbsp;2: Map scene  
+Byte 1: [[DLC guard]]  
 Bit 28: Secret viewpoint  
 </td></tr>
 
