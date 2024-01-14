@@ -27,7 +27,7 @@ Bit 1: Use map items<br>
 <code>float height</code></strong>
 </td>
 <td>
-<p>Width and height of the area in which the models will be visible.</p>
+<p>Width and height of the area, in meters, in which the models will be visible.</p>
 </td>
 </tr>
 
