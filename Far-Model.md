@@ -70,7 +70,7 @@ Scale of the model.
 
 <tr>
 <td>
-<strong><code>u32 children_count</code><br>
+<strong><code>u32&nbsp;children_count</code><br>
 <code>u64 child_uid</code><b>&nbsp;(repeated)</b></strong>
 </td>
 <td>
