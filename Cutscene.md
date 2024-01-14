@@ -26,7 +26,7 @@ Bit 28: Secret viewpoint
 
 <tr><td>
 <strong><code>u32 tags_count</code></strong><br>
-<strong><code>array_token item_tags</code></strong><br>
+<strong><code>array_token&nbsp;item_tags</code></strong><br>
 </td><td>
 Tags.
 </td></tr>
