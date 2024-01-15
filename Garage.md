@@ -45,7 +45,7 @@ The UID of the node of this item.
 </tr>
 
 <tr><td>
-<strong><code>u64 prefab_link_uid</code></strong>
+<strong><code>u64&nbsp;prefab_link_uid</code></strong>
 </td><td>
 The UID of the prefab this item is linked to.
 </td>
