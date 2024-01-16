@@ -49,14 +49,21 @@ The UID of the prefab this item is linked to.
 <strong><code>u32 node_count</code></strong><br>
 <strong><code>array_u64&nbsp;node_uids</code></strong>
 </td><td>
-Repeated six times, with UIDs of nodes which represent the following spawn point types:
+UIDs of nodes which represent the prefab's spawn points.
+</td></tr>
 
-* UnloadEasy
-* UnloadMedium
-* UnloadHard
-* Trailer
-* (unknown)
-* LongTrailer
+<tr><td>
+<strong><code>array_u32 node_flags</code></strong><br>
+</td><td>
+<p>A flag field for each spawn point.</p>
+<p>
+Bits 0-3: The spawn point type.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;1: Parking spot (easy)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;2: Parking spot (medium)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;3: Parking spot (difficult)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;4: Trailer spawn point<br>
+Bits 4-7: Always 1111.
+</p>
 </td></tr>
 
 </table>
