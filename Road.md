@@ -95,7 +95,7 @@ Unit name of the road.
 <strong><code>token&nbsp;right_lanes_variant</code></strong><br>
 <strong><code>token left_lanes_variant</code></strong>
 </td><td>
-?
+Traffic rules.
 </td></tr>
 
 <tr><td>
