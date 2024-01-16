@@ -62,7 +62,7 @@ Bits 0-3: The spawn point type.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2: Parking spot (medium)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;3: Parking spot (difficult)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;4: Trailer spawn point<br>
-Bits 4-7: Always 1111.
+Bits 4-7: Sometimes 1111, sometimes 1000. Don't know what this means.
 </p>
 </td></tr>
 
