@@ -19,6 +19,8 @@ Item file: base
 <p>Flags:<br>
 Byte 1: Spawn point type.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;0: Gas station<br>
+&nbsp;&nbsp;&nbsp;&nbsp;4: Hotel(?)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;5: Recruitment agency<br>
 &nbsp;&nbsp;&nbsp;&nbsp;7: Weigh station<br>
 Bit 31: Always 1.
 </p>
