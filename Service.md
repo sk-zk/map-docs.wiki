@@ -25,6 +25,8 @@ Byte 1: Spawn point type.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;5: Recruitment agency<br>
 &nbsp;&nbsp;&nbsp;&nbsp;7: Weigh station<br>
 Bit 31: Always 1.
+
+TODO: Find the other spawn point types
 </p>
 </td>
 </tr>
