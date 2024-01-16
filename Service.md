@@ -1,4 +1,4 @@
-A [[prefab slave item|Prefab#u32-slave_count]] which is placed for the gas station spawn point type of a [[prefab]] model.
+A [[prefab slave item|Prefab#u32-slave_count]] which is placed for several spawn point types of a [[prefab]] model.
 
 Item ID: 0x07 (7)  
 Item file: base
@@ -17,6 +17,9 @@ Item file: base
 <p>See [[kDOP item]].</p>
 
 <p>Flags:<br>
+Byte 1: Spawn point type.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;0: Gas station
+&nbsp;&nbsp;&nbsp;&nbsp;7: Weigh station
 Bit 31: Always 1.
 </p>
 </td>
