@@ -1,6 +1,6 @@
 A [[prefab slave item|Prefab#u32-slave_count]] which is placed for the gas station spawn point type of a [[prefab]] model.
 
-Item ID: 0x7 (7)  
+Item ID: 0x07 (7)  
 Item file: base
 
 ## Structure
