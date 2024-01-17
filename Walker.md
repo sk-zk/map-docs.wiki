@@ -1,0 +1,78 @@
+Obsolete item for making pedestrians move along a path.
+
+Walkers have been deprecated in 1.36 and replaced with [[Movers|Mover]], but, as of 1.49,
+have not yet been removed from the game, despite no longer being used in europe.mbd.
+
+Item ID: 0x1C (28)  
+Item file: aux
+
+## Structure
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+<p>See [[kDOP item]].</p>
+
+<p>Flags:<br>
+Bit 1: Use curved path<br>
+Bit 2: Active during day<br>
+Bit 3: Active during night<br>
+Bit 4: Bounce at end<br>
+Bit 5: Follow dir<br>
+Bit 6: Deactivate during nice weather<br>
+Bit 7: Deactivate during bad weather<br>
+Bit 8: No random speed factor<br>
+</p>
+</td></tr>
+
+<tr><td>
+<strong><code>token name_prefix</code></strong>
+</td><td>
+</td></tr>
+
+<tr><td>
+<strong><code>float speed</code></strong>
+</td><td>
+</td></tr>
+
+<tr><td>
+<strong><code>float end_delay</code></strong>
+</td><td>
+</td></tr>
+
+<tr><td>
+<strong><code>u32 count</code></strong>
+</td><td>
+</td></tr>
+
+<tr><td>
+<strong><code>float width</code></strong>
+</td><td>
+</td></tr>
+
+<tr><td>
+<strong><code>float angle</code></strong>
+</td><td>
+</td></tr>
+
+<tr><td>
+<strong><code>u32 lengths_count</code></strong><br>
+<strong><code>array_float lengths</code></strong><br>
+</td><td>
+Cached lengths of the path segments.
+</td></tr>
+
+<tr><td>
+<strong><code>u32 node_count</code></strong><br>
+<strong><code>array_float node_uids</code></strong><br>
+</td><td>
+UIDs of the nodes of the walker.
+</td></tr>
+
+</table>
