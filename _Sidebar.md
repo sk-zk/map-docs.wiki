@@ -1,4 +1,4 @@
-**[[Map format]]**
+**[[Map format|Home]]**
 * [[.mbd|mbd]]
 * <details>
   <summary>[[.base/.aux/.snd|base, aux and snd]]</summary>
