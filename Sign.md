@@ -45,7 +45,7 @@ Look and variant of the model.
 </td><td>
 For legacy navigation signs: boards on the sign.
 
-AFAIK, there are either 0 or 3 entries, even if the sign has 1 or 2 boards.  
+To the best of my knowledge, there are either 0 or 3 entries, even if the sign has 1 or 2 boards.  
 See [[Sign board struct]].
 </td></tr>
 
