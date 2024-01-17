@@ -17,7 +17,7 @@ Item file: base
 <p>See [[kDOP item]].</p>
 
 <p>Flags:<br>
-Byte 1: Spawn point type.<br>
+Byte 0: Spawn point type.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;0: Gas station<br>
 &nbsp;&nbsp;&nbsp;&nbsp;1: Service station<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2: Truck dealer<br>
