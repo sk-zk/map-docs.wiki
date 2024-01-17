@@ -34,7 +34,7 @@ Bit 10: No vegetation collision
 <tr><td>
 <strong><code>float3 control_point</code> x16</strong>
 </td><td>
-The positions of the 4x4 control points of the item, relative to its center.
+The positions of the 4×4 control points of the item, relative to its center.
 </td></tr>
 
 <tr><td>
@@ -54,7 +54,9 @@ UID of the node of this item.
 <tr><td>
 <strong><code>u32 rnd_seed</code></strong>
 </td><td>
-The seed used for placing vegetation.
+The seed for the RNG which determines which vegetation models
+to place. The position of the models does not appear to be
+affected by this.
 </td></tr>
 
 <tr><td>
