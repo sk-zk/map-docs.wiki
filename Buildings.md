@@ -52,7 +52,9 @@ Cached length of this segment; see [[Polyline item]].
 <tr><td>
 <strong><code>u32 random_seed</code></strong>
 </td><td>
-Seed. Affects schemes that use vegetation.
+The seed for the RNG which determines which vegetation models
+to place. The position of the models does not appear to be
+affected by this.
 </td></tr>
 
 <tr><td>
