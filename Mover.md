@@ -83,7 +83,7 @@ Amount of objects on the path.
 <strong><code>u32 lengths_count</code></strong><br>
 <strong><code>array_float lengths</code></strong>
 </td><td>
-<p>Cached length of each individual segment.</p>
+<p>Cached lengths of each individual segment.</p>
 </td></tr>
 
 <tr><td>
