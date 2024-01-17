@@ -32,7 +32,7 @@ Bit 10: No vegetation collision
 </td></tr>
 
 <tr><td>
-<strong><code>float3 control_point</code> x16</strong>
+<strong><code>float3 control_point</code> ×16</strong>
 </td><td>
 The positions of the 4×4 control points of the item, relative to its center.
 </td></tr>
@@ -60,7 +60,7 @@ affected by this.
 </td></tr>
 
 <tr><td>
-<strong><code>struct vegetation</code> x3</strong>
+<strong><code>struct vegetation</code> ×3</strong>
 </td><td>
 Vegetation, see [[Vegetation struct]].
 </td></tr>
