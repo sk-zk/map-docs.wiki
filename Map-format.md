@@ -2,7 +2,7 @@ This wiki contains some (unofficial) documentation for the binary map format of 
 
 Nothing in this wiki is guaranteed to be 100% accurate; I'm just piecing things together as I go. 
 
-Updated for [[map format version]] **898** (game version **1.47/1.48**).
+Updated for [[map format version]] **900** (game version **1.48.5/1.49**).
 
 ## [[.mbd|mbd]]
 The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It defines various global settings such as the scale of the map.
