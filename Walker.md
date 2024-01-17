@@ -20,14 +20,14 @@ Item file: aux
 <p>See [[kDOP item]].</p>
 
 <p>Flags:<br>
-Bit 1: Use curved path<br>
-Bit 2: Active during day<br>
-Bit 3: Active during night<br>
-Bit 4: Bounce at end<br>
-Bit 5: Follow dir<br>
-Bit 6: Deactivate during nice weather<br>
-Bit 7: Deactivate during bad weather<br>
-Bit 8: No random speed factor<br>
+Bit 0: Use curved path<br>
+Bit 1: Active during day<br>
+Bit 2: Active during night<br>
+Bit 3: Bounce at end<br>
+Bit 4: Follow dir<br>
+Bit 5: Deactivate during nice weather<br>
+Bit 6: Deactivate during bad weather<br>
+Bit 7: No random speed factor<br>
 </p>
 </td></tr>
 
