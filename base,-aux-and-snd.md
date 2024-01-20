@@ -1,7 +1,7 @@
 The .base, .aux and .snd files contain the items and nodes of a sector. The structure of all three files is identical; the only difference is which item types they contain.
 
 <p><strong>.base</strong> contains the following item types:<br>
-[[Bus Stop]], [[City]], [[Company]], [[Cut Plane]], [[Cutscene]], [[Ferry]], [[Garage]], [[Map Area]], 
+[[Bus Stop]], [[City]], [[Company]], [[Cut Plane]], [[Cutscene]], [[Ferry]], [[Fuel Pump]], [[Garage]], [[Map Area]], 
 [[Map Overlay]], [[Prefab]], [[Road]], [[Service]], [[Sign]] (if it has a traffic rule), 
 [[Traffic Area]], [[Trajectory]], [[Trigger]], [[Visibility Area]].</p>
 
