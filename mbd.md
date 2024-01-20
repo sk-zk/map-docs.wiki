@@ -1,4 +1,4 @@
-The .mbd file ("map binary data") is the root file of a [[map|Map Format]].
+The .mbd file ("map binary data") is the root file of a map.
 
 ## Structure
 
