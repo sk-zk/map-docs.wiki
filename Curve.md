@@ -88,7 +88,7 @@ Terrain material for models like <code>terrain_decal_*m</code>.
 <tr><td>
 <strong><code>u32 terrain_color</code></strong>
 </td><td>
-Custom terrain color as RGBA. Default is #FFFFFF.
+Color tint of the terrain as RGBA. Default is #FFFFFF (white).
 </td></tr>
 
 <tr><td>
