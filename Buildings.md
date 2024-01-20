@@ -28,13 +28,13 @@ Byte 2: Color variant, 1-indexed. 0 means the scheme doesn't have any<br>
 <tr><td>
 <strong><code>token scheme</code></strong>
 </td><td>
-Unit name of the building scheme.
+Unit name of the building scheme, as defined in as defined in <code>/def/world/building_scheme.sii</code>.
 </td></tr>
 
 <tr><td>
 <strong><code>token look_override</code></strong>
 </td><td>
-Look of the building.
+The look of the building model.
 </td></tr>
 
 <tr><td>
