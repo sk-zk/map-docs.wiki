@@ -30,7 +30,7 @@ Bit 6: No mirror reflection
 <tr><td>
 <strong><code>u64 node_uid</code></strong>
 </td><td>
-UID of the compound node.
+UID of the compound's parent node.
 </td></tr>
 
 <tr><td>
