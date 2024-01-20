@@ -108,7 +108,7 @@ Unit names of the first part, last part and center part.
 <tr><td>
 <strong><code>token model_look</code></strong>
 </td><td>
-Look of the .pmd, if applicable.
+Look of the curve model, if applicable.
 </td></tr>
 
 <tr><td>
