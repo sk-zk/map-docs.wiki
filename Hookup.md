@@ -43,7 +43,7 @@ Bits 16-17: Model detail
 <tr><td>
 <strong><code>string hookup_name</code></strong>
 </td><td>
-Name of the model type to spawn. Not sure where these are defined.
+Name of the model pool.
 </td></tr>
 
 <tr><td>
