@@ -55,7 +55,7 @@ The UID of the prefab this item is linked to.
 <strong><code>u32 node_count</code></strong><br>
 <strong><code>array_u64 node_uids</code></strong>
 </td><td>
-<p>Probably UIDs of nodes of trailer spawn points.</p>
+<p>UIDs of nodes placed for the `TrailerSpawn` spawn point.</p>
 </td>
 </tr>
 
