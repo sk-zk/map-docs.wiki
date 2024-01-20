@@ -63,7 +63,8 @@ Seed for vegetation etc.
 <tr><td>
 <strong><code>float stretch_coef</code></strong>
 </td><td>
-Stretches the model along the path.
+Coefficient for stretching the scheme along the path. For some curves,
+this stretches the model; for others, it places its elements further apart.
 </td></tr>
 
 <tr><td>
