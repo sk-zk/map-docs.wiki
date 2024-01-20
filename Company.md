@@ -53,7 +53,7 @@ UIDs of nodes which represent the prefab's spawn points.
 </td></tr>
 
 <tr><td>
-<strong><code>array_u32 node_flags</code></strong><br>
+<strong><code>array_u32&nbsp;node_flags</code></strong><br>
 </td><td>
 <p>A flag field for each spawn point.</p>
 <p>
