@@ -1,4 +1,4 @@
-A [[prefab slave item|Prefab#u32-slave_count]] which is placed for the Garage spawn point type of a [[prefab]] model.
+A prefab slave item which is placed for the `GaragePoint` and `BuyPoint` spawn point types of a [[prefab]] model.
 
 Item ID: 0x16 (22)  
 Item file: base
@@ -33,7 +33,7 @@ The map must contain a [[City]] item with the same token, or the game will log t
 <tr><td>
 <strong><code>u32 buy_mode</code></strong>
 </td><td>
-Determines if the point is the buy point of the garage (1) or not (0).
+Determines if the point is a `BuyPoint` (1) or `GaragePoint` (0).
 </td>
 </tr>
 
