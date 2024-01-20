@@ -33,7 +33,7 @@ The map must contain a [[City]] item with the same token, or the game will log t
 <tr><td>
 <strong><code>u32 buy_mode</code></strong>
 </td><td>
-Determines if the point is a `BuyPoint` (1) or `GaragePoint` (0).
+Determines if the point is a <code>BuyPoint</code> (1) or <code>GaragePoint</code> (0).
 </td>
 </tr>
 
@@ -55,7 +55,7 @@ The UID of the prefab this item is linked to.
 <strong><code>u32 node_count</code></strong><br>
 <strong><code>array_u64 node_uids</code></strong>
 </td><td>
-<p>UIDs of nodes placed for the `TrailerSpawn` spawn point.</p>
+<p>UIDs of nodes placed for the <code>TrailerSpawn</code> spawn point.</p>
 </td>
 </tr>
 
