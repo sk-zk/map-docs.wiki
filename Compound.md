@@ -1,7 +1,7 @@
 A container type which groups multiple .aux items into a single item, with an additional parent node to which they are tethered. Both the item data and the nodes of compounded items are contained within its compound item rather than having entries in the regular item and node arrays of the sector file.
 
 The editor does not allow signs to be added to compounds, but signs without traffic rules can be added externally and the game will load them without issues.  
-Likewise, the editor requires a compound to consist of at least two items, but a compound of only one item is supported (though somewhat pointless) if created externally.  
+Likewise, the editor requires a compound to consist of at least two items, but a compound of only one item is supported (albeit somewhat pointless) if created externally.  
 A compound which contains a .base item will crash the game.
 
 Item ID: 0x28 (40)  
