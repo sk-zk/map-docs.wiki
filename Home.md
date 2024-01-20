@@ -1,4 +1,4 @@
-This wiki contains some (unofficial) documentation for the binary map format of ETS2 and ATS, using the output of the editor console command `edit_save_text` as a guideline. 
+This wiki contains some (unofficial) documentation for the binary map format of Euro Truck Simulator 2 and American Truck Simulator, using the output of the editor console command `edit_save_text` as a guideline. 
 
 Nothing in this wiki is guaranteed to be 100% accurate; I'm just piecing things together as I go. 
 
