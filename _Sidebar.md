@@ -17,6 +17,7 @@
   * [[Cutscene]]
   * [[Far Model]]
   * [[Ferry]]
+  * [[Fuel Pump]]
   * [[Garage]]
   * [[Gate]]
   * [[Hinge]]
