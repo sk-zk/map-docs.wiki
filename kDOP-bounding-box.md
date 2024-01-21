@@ -1,4 +1,4 @@
-The kDOP bounding box of the item, used for rendering and collision detection.
+The k-DOP bounding box of the item, used for rendering and collision detection.
 
 [See here](http://what-when-how.com/advanced-methods-in-computer-graphics/collision-detection-advanced-methods-in-computer-graphics-part-2/) for an explanation. (I don't actually understand this, but I'm sure somebody reading this does.)
 
