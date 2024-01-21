@@ -12,7 +12,7 @@ Item file: aux
 <tr><td>
 <strong><code>struct&nbsp;kdop_item</code></strong>
 </td><td>
-<p>See [[kDOP item]].</p>
+<p>See [[k-DOP item|k‐DOP-item]].</p>
 
 <p>Flags:<br>
 none.
