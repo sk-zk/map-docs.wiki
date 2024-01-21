@@ -13,7 +13,7 @@ The item has a base part and a data part.
 <strong><code>struct kdop_item</code></strong>
 </td><td>
 
-See [[kDOP item]].
+See [[k-DOP item|k‐DOP-item]].
 
 Flags:
 
