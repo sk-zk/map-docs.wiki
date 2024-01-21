@@ -14,7 +14,7 @@ Item file: aux
 <strong><code>struct kdop_item</code></strong>
 </td><td>
 
-See [[kDOP item]].  
+See [[k-DOP item|k‐DOP-item]].  
 
 Flags:  
 Bit 0: Water reflection  
