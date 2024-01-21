@@ -14,7 +14,7 @@ Item file: base
 <strong><code>struct kdop_item</code></strong>
 </td>
 <td>
-<p>See [[kDOP item]].</p>
+<p>See [[k-DOP item|k‐DOP-item]].</p>
 <p>Flags:<br>
 <p>Bits 0-7:  Hide for zoom level 0-7 respectively</p>
 <p>Byte 1: [[DLC guard]]</p>
