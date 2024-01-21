@@ -65,42 +65,42 @@ Keyframes of the path; one per node. The keyframe struct looks as follows (<code
 <tr><td>
 <strong><code>s32</code></strong>
 </td><td>
-[[Easing function|Keyframe easing function enum]] to use for speed changes
+[[Easing function|Keyframe easing function enum]] to use for speed changes.
 </p>
 </td></tr>
 
 <tr><td>
 <strong><code>s32</code></strong>
 </td><td>
-[[Easing function|Keyframe easing function enum]] to use for rotation changes
+[[Easing function|Keyframe easing function enum]] to use for rotation changes.
 </p>
 </td></tr>
 
 <tr><td>
 <strong><code>float</code></strong>
 </td><td>
-Speed coefficient
+Multiplier for the main camera speed.
 </p>
 </td></tr>
 
 <tr><td>
 <strong><code>float</code></strong>
 </td><td>
-Keyframe FOV
+Keyframe FOV.
 </p>
 </td></tr>
 
 <tr><td>
 <strong><code>float3</code></strong>
 </td><td>
-Position of the first control point
+Position of the first control point.
 </p>
 </td></tr>
 
 <tr><td>
 <strong><code>float3</code></strong>
 </td><td>
-Position of the second control point
+Position of the second control point.
 </p>
 </td></tr>
 </table>
@@ -112,7 +112,7 @@ Unlike what you'd expect, the control point positions stored here are not the po
 <tr><td>
 <strong><code>float camera_speed</code></strong><br>
 </td><td>
-Camera speed.
+Main camera speed.
 </td></tr>
 
 </table>
