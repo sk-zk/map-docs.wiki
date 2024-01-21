@@ -22,7 +22,7 @@ The UID of the item.
 <tr><td>
 <strong><h5><code>struct&nbsp;kdop</code></h5></strong>
 </td><td>
-See [[kDOP bounding box]].
+See [[k-DOP bounding box]].
 </td></tr>
 
 <tr><td>
