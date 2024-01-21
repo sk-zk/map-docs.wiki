@@ -14,7 +14,7 @@ Item file: aux
 <strong><code>struct kdop_item</code></strong>
 </td>
 <td>
-<p>See [[kDOP item]].</p>
+<p>See [[k-DOP item|k‐DOP-item]].</p>
 <p>Flags:<br>
 Bit 0: Water reflection<br>
 Bit 1: Use map items<br>
