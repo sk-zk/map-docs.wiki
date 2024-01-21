@@ -16,7 +16,7 @@ Item file: base
 <strong><code>struct kdop_item</code></strong>
 </td><td>
 
-See [[kDOP item]].  
+See [[k-DOP item|k‐DOP-item]].  
 
 Flags:  
 Bits 0-1: Area behavior.  
