@@ -17,10 +17,10 @@ Item file: base
 <p>See [[k-DOP item|k‐DOP-item]].</p>
 
 <p>Flags:<br>
-Bit 0:  Draw over<br>
-Bit 1:  Draw outline  <br>
-Bit 3:  Type of map area:<br> 
-&nbsp;&nbsp;&nbsp;&nbsp;0: Visual for color tiles in the minimap  <br>
+Bit 0: Draw over<br>
+Bit 1: Draw outline<br>
+Bit 3: Type of map area:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;0: Draws a polygon onto the UI map. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;1: Navigation for marking entrance of big rest areas etc.<br>  
 Bit 4: Secret area<br>
 Byte 1: [[DLC guard]]
