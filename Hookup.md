@@ -21,7 +21,6 @@ Bit 0: Water reflection
 Bit 1: Ignore cut planes  
 Bit 2: No shadows  
 Bit 3: No mirror reflections  
-Bit 4: Low poly only  
 Bit 5: No physics  
 Bit 6: Fixed seed  
 Bits 8-9: Node alignment  
@@ -38,6 +37,9 @@ Bits 16-17: Model detail
 &nbsp;&nbsp;&nbsp;&nbsp;1: Average  
 &nbsp;&nbsp;&nbsp;&nbsp;2: Low  
 &nbsp;&nbsp;&nbsp;&nbsp;3: Very low  
+
+Removed flags:  
+Bit 4: Low poly only  
 </td></tr>
 
 <tr><td>
