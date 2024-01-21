@@ -1,7 +1,7 @@
 Obsolete item for making pedestrians move along a path.
 
 Walkers have been deprecated in 1.36 and replaced with [[Movers|Mover]], but, as of 1.49,
-have not yet been removed from the game, despite no longer being used in europe.mbd.
+have not yet been removed from the game, despite no longer being used in `europe.mbd`.
 
 Item ID: 0x1C (28)  
 Item file: aux
@@ -17,7 +17,7 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-<p>See [[kDOP item]].</p>
+<p>See [[k-DOP item|k‐DOP-item]].</p>
 
 <p>Flags:<br>
 Bit 0: Use curved path<br>
