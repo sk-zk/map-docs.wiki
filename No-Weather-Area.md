@@ -12,8 +12,8 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]].<br>
-No flags for this item as far as I'm aware.
+<p>See [[k-DOP item|k‐DOP-item]].</p>
+<p>No flags for this item as far as I'm aware.</p>
 </td></tr>
 
 <tr><td>
