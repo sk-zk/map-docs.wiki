@@ -12,7 +12,7 @@ Item file: base if the sign has a traffic rule associated with it; aux otherwise
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-<p>See [[kDOP item]].</p>
+<p>See [[k-DOP item|k‐DOP-item]].</p>
 
 Flags:  
 Bit 24: Follow road direction  
