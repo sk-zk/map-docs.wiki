@@ -82,7 +82,7 @@ If not 0, forces the model to repeat every <i>n</i> meters, overriding the defau
 <tr><td>
 <strong><code>token terrain_material</code></strong>
 </td><td>
-Terrain material for models like <code>terrain_decal_*m</code>.
+Unit name of the terrain material for models like <code>terrain_decal_*m</code>.
 </td></tr>
 
 <tr><td>
@@ -94,7 +94,7 @@ Color tint of the terrain as RGBA. Default is #FFFFFFFF (white).
 <tr><td>
 <strong><code>float terrain_rot</code></strong>
 </td><td>
-UV rotation of terrain textures.
+UV rotation of the terrain texture.
 </td></tr>
 
 <tr><td>
