@@ -47,7 +47,7 @@ Look and variant of the model.
 <strong><code>u32 add_parts_count</code></strong><br>
 <strong><code>array_token add_parts</code></strong>
 </td><td>
-List of enabled additional parts.
+Unit names of enabled additional parts.
 </td></tr>
 
 <tr><td>
