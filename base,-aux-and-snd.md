@@ -34,7 +34,7 @@ See [[Header]].
 <strong><code>u32 item_count</code></strong><br>
 <strong><code>array_struct&nbsp;items</code></strong>
 </td><td>
-Contains the items of the sector. Each entry starts with a [[kDOP item]] followed by item-specific data.
+Contains the items of the sector. Each entry starts with a [[k-DOP item|k‐DOP-item]] followed by item-specific data.
 </td></tr>
 
 <tr><td>
