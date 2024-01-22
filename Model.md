@@ -20,12 +20,8 @@ Bit 0: Left hand traffic  <br>
 Bit 1: Water reflection  <br>
 Bit 2: Ignore cut planes  <br>
 Bit 3: No model hookups  <br>
-<br>
-Bits 4-5: LOD  <br>
-&nbsp;&nbsp;&nbsp;&nbsp;0: Dynamic (default)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;1: LOD from 100 m<br>
-&nbsp;&nbsp;&nbsp;&nbsp;2: LOD from 200 m<br>
-<br>
+Bits 4-5: LOD variant<br>
+Bits 8-12: Color variant, 1-indexed. 0 means the model doesn't have any<br>
 Bit 12: Detail vegetation  <br>
 Bit 13: No collision  <br>
 Bit 14: No shadows  <br>
@@ -71,19 +67,19 @@ Relative scale of the model.
 <tr><td>
 <strong><code>token terrain_material</code></strong>
 </td><td>
-Apparently, there are models with terrain?
+Unit name of the terrain material for models with terrain.
 </td></tr>
 
 <tr><td>
 <strong><code>u32 terrain_color</code></strong>
 </td><td>
-Color for said terrain as RGBA.
+Color tint for said terrain as RGBA.
 </td></tr>
 
 <tr><td>
 <strong><code>float terrain_rot</code></strong>
 </td><td>
-UV rotation of terrain textures.
+UV rotation of the terrain texture.
 </td></tr>
 
 </table>
