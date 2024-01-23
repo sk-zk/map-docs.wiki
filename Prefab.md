@@ -81,7 +81,7 @@ Again, it is important that the position of these items in the map matches the p
 <tr><td>
 <strong><code>u64 ferry_link_uid</code></strong>
 </td><td>
-Links to a [[Ferry]] item if the prefab is a ferry. Set to 0 otherwise.
+UID of a [[Ferry]] item if this prefab is the last prefab before a ferry. Set to 0 otherwise.
 </td></tr>
 
 <tr><td>
