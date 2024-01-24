@@ -309,7 +309,7 @@ List of enabled additional parts.
 <strong><code>u32 right_edge_override_count</code></strong><br>
 <strong><code>array_struct right_edge_override</code></strong>
 </td><td>
-<p>Places edge models along the specified segments of the road item rather than its entirety. The length of these segments matches the width of the terrain quads.</p>
+<p>Places edge models along the specified section of the road rather than its entirety. The length of these segments matches the width of three road quads.</p>
 <table>
 <thead>
 <th>Field(s)</th>
@@ -320,13 +320,13 @@ List of enabled additional parts.
 <tr><td>
 <strong><code>u16 position</code></strong>
 </td><td>
-Index (in forward direction) of the segment where the override begins.
+Index (in forward direction) of the section where the override begins.
 </td></tr>
 
 <tr><td>
 <strong><code>u16 count</code></strong>
 </td><td>
-Length of the override, in segments.
+Length of the override, in sections.
 </td></tr>
 
 <tr><td>
@@ -344,7 +344,7 @@ The edge model.
 <strong><code>u32 right_variant_override_count</code></strong><br>
 <strong><code>array_struct right_variant_override</code></strong>
 </td><td>
-<p>Applies a model variant to the specified segments of the road item rather than its entirety. The length of these segments matches the width of the terrain quads.</p>
+<p>Applies a model variant to the specified sections of the road rather than its entirety. The length of these segments matches the width of three road quads.</p>
 <p>On single carriageways, only the right override applies to the road.</p>
 <table>
 <thead>
@@ -356,13 +356,13 @@ The edge model.
 <tr><td>
 <strong><code>u16 position</code></strong>
 </td><td>
-Index (in forward direction) of the segment where the override begins.
+Index (in forward direction) of the section where the override begins.
 </td></tr>
 
 <tr><td>
 <strong><code>u16 count</code></strong>
 </td><td>
-Length of the override, in segments.
+Length of the override, in sections.
 </td></tr>
 
 <tr><td>
