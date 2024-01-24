@@ -46,7 +46,31 @@ Look and variant of the model.
 For legacy navigation signs: boards on the sign.
 
 To the best of my knowledge, there are either 0 or 3 entries, even if the sign has 1 or 2 boards.  
-See [[Sign board struct]].
+
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>token road</code></strong>
+</td><td>
+Symbol of the road.
+</td></tr>
+
+<tr><td>
+<strong><code>token city1</code></strong><br>
+<strong><code>token city2</code></strong>
+</td><td>
+<p>City names.</p>
+</td></tr>
+
+</table>
+
+<p>All of the above are overlays defined in <code>/def/world/overlay.sii</code>.</p>
+
 </td></tr>
 
 <tr><td>
