@@ -20,7 +20,7 @@ Item file: aux
 <p>See [[k-DOP item|k‐DOP-item]].</p>
 
 <p>Flags:<br>
-Bit 0: Use curved path<br>
+Bit 0: Use curved path (uses a Catmull-Rom spline)<br>
 Bit 1: Active during day<br>
 Bit 2: Active during night<br>
 Bit 3: Bounce at end<br>
