@@ -22,8 +22,8 @@ Item file: base
 &nbsp;&nbsp;&nbsp;&nbsp;0: Road name: item will display an image<br>
 &nbsp;&nbsp;&nbsp;&nbsp;1: Parking: item will display a rest area symbol<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2: City name: item will display the name of a city like a City item<br>
-&nbsp;&nbsp;&nbsp;&nbsp;4: User text: item will display user text<br>
-&nbsp;&nbsp;&nbsp;&nbsp;16: Landmark: (?) </p>
+&nbsp;&nbsp;&nbsp;&nbsp;3: Landmark: (?) <br>
+&nbsp;&nbsp;&nbsp;&nbsp;4: User text: item will display user text</p>
 <p>Bit 19: Secret overlay</p>
 </td>
 </tr>
