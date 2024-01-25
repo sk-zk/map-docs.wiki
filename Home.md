@@ -26,4 +26,6 @@ Strings in this format are UTF8 Pascal strings with a uint64 length prefix (you 
 
 A [[token]] is an 8-byte type which encodes a string of up to 12 characters from a limited character set. It's used as an identifier throughout the Prism engine.
 
+Indices of bit fields in this wiki are counted from LSB to MSB and are given as an index rather than a power of two. In other words, in the bit field 0b1000, the flag which is set to 1 has the index 3, not 8.
+
 The other data types should be self-explanatory.
