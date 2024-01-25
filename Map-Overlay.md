@@ -24,7 +24,7 @@ Byte 0: Overlay type.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;4: User text: item will display user text<br>
 Byte 1: [[DLC guard]]<br>
 Bits 17-24:  Hide for zoom level 0-7 respectively<br>
-Bit 19: Secret overlay<br>
+Bit 16: Secret overlay<br>
 </p>
 </td>
 </tr>
