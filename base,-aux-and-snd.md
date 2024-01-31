@@ -1,5 +1,7 @@
 The .base, .aux and .snd files contain the items and nodes of a sector. The structure of all three files is identical; the only difference is which item types they contain.
 
+## Item types
+
 <p><strong>.base</strong> contains the following item types:<br>
 [[Bus Stop]], [[City]], [[Company]], [[Cut Plane]], [[Cutscene]], [[Ferry]], [[Fuel Pump]], [[Garage]], [[Map Area]], 
 [[Map Overlay]], [[Prefab]], [[Road]], [[Service]], [[Sign]] (if it has a traffic rule), 
@@ -13,7 +15,7 @@ The .base, .aux and .snd files contain the items and nodes of a sector. The stru
 <p><strong>.snd</strong> contains the following item types:<br>
 [[Sound]]</p>
 
-The .snd file is optional. The other two must be present even if one of them contains no items.
+The .snd file is optional; .base and .aux must be present even if only one of them contains items.
 
 ## Structure
 
@@ -54,3 +56,6 @@ Contains the [[nodes|Node]] of the items in this file.
 </td></tr>
 
 </table>
+
+## Determining the sector of an item
+Which sector a map item should be written to is determined by the center point of its nodes. For example, a Road segment going from (-15, 0, 35) to (35, 0, -15) will have a center point of (10, 0, 10) and therefore belongs to sector (0, 0), despite the fact that neither of its nodes fall in that sector.
