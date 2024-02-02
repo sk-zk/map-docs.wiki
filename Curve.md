@@ -41,11 +41,10 @@ Unit name of the curve model, as defined in <code>/def/world/curve_model.sii</co
 <tr><td>
 <strong><code>array_u64 node_uids</code></strong>
 </td><td>
-UIDs of 
-
-* the backward node
-* the forward node
-* and 0 two times. No idea what that's about.
+Contains four elements: the UIDs of the backward node and the forward node,
+followed by helper nodes (if used; set to 0 otherwise). Some variants of
+some curves define model  locators for which the editor adds nodes to the map,
+which other polyline items can be attached to.
 </td></tr>
 
 <tr><td>
