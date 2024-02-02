@@ -43,6 +43,7 @@ Flags:
 Bit 0: Is red node  
 Bit 1: Is country border  
 Bit 2: Free rotation  
+Bit 3: Is curve locator  
 Byte 1: Forward country ID  
 Byte 2: Backward country ID  
 Bit 26: Locked
