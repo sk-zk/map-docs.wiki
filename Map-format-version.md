@@ -1,4 +1,4 @@
-The map format version for recent versions of the games.
+The map format version for recent versions of ETS2 and ATS.
 
 |Map version|Game version|
 |---|---|
