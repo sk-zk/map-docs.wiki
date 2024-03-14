@@ -2,7 +2,7 @@ The optional .layer file stores the associated editor layer of map items.
 
 Note that `edit_save_text` still outputs the binary version rather than a human-readable version of this file.
 
-# Structure
+## Structure
 The file begins with the usual [[header|Header]]. 
 
 After this, it contains a UID referencing the map item, followed by one byte storing the layer. This is repeated until the EOF marker `0xFFFFFFFFFFFFFFFF`.
