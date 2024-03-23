@@ -11,7 +11,7 @@ The map format version for recent versions of ETS2 and ATS.
 |888|1.40|
 |889|1.41&ndash;1.42|
 |891|1.43|
-|893|1.44&ndash;1.45 beta|
+|893|1.44|
 |895|1.45|
 |896|1.46|
 |898|1.47&ndash;1.48|
