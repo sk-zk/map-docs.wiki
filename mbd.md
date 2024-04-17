@@ -35,8 +35,9 @@ Not sure what this does. Seems to change with each editor session.
 <tr><td>
 <strong><code>float4 position</code></strong>
 </td><td>
-Start position. This field doesn't use global coords<br>
-and I haven't yet figured out how to translate between them.
+Start position for the Run Map feature in the editor.
+The first three values are the global XYZ coordinate of the spawn point,
+and the fourth is ... something else.
 </td></tr>
 
 <tr><td>
@@ -69,7 +70,7 @@ Sets the map scale inside [[City]] areas.
 <tr><td>
 <strong><code>u8 europe_map_ui_corrections</code></strong>
 </td><td>
-Boolean. Is enabled in <code>europe.mbd</code>. Nobody seems to know definitively what this does, but
+Boolean; is enabled in <code>europe.mbd</code>. Nobody seems to know definitively what this does, but
 I'm guessing it might be related to Britain having a different scale in ETS2.
 </td></tr>
 
