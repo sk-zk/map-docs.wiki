@@ -36,8 +36,8 @@ Not sure what this does. Seems to change with each editor session.
 <strong><code>float4 position</code></strong>
 </td><td>
 Start position for the Run Map feature in the editor.<br>
-The first three values are the global XYZ coordinate of the spawn point,<br>
-and the fourth is ... something else.
+The first three values are the global XYZ coordinate of<br>
+the spawn point, and the fourth is ... something else.
 </td></tr>
 
 <tr><td>
