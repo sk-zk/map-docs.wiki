@@ -58,4 +58,4 @@ Contains the [[nodes|Node]] of the items in this file.
 </table>
 
 ## Determining the sector of an item
-Which sector a map item should be written to is determined by the center point of its nodes. For example, a Road segment going from (-15, 0, 35) to (35, 0, -15) will have a center point of (10, 0, 10) and therefore belongs to sector (0, 0), despite the fact that neither of its nodes fall in that sector.
+Which sector a map item should be written to is determined by the center point of its nodes. For example, a Road item going from (-15, 0, 35) to (35, 0, -15) will have a center point of (10, 0, 10) and therefore belongs to sector (0, 0), despite the fact that neither of its nodes fall in that sector.
