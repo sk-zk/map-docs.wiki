@@ -15,4 +15,4 @@ The map format version for recent versions of ETS2 and ATS.
 |895|1.45|
 |896|1.46|
 |898|1.47&ndash;1.48|
-|900|1.48.5&ndash;1.49<br>(+ 1.50 experimental beta)|
+|900|1.48.5&ndash;1.50|
