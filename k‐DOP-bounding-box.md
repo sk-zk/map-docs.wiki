@@ -7,7 +7,7 @@ referenced in the item, but since you just can recalculate them in the editor, I
 
 If there are too many items with all values set to 0, the game will crash.
 
-## Structures
+## Structure
 
 <table>
 <thead>
