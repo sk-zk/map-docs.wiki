@@ -166,7 +166,7 @@ The UIDs of the backward and forward nodes of the road.
 <tr><td>
 <strong><code>float length</code></strong>
 </td><td>
-<p>Cached length of the road segment. See [[Polyline item]].</p>
+<p>Cached length of the road item. See [[Polyline item]].</p>
 <p>The minimum length of a road is >0.4 m for Superfine, 1.25 m for High Poly, and 3.75 m for normal resolution.
 The maximum length of a road is 1000 m.</p>
 </td></tr>
