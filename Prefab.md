@@ -182,7 +182,7 @@ See [[Vegetation sphere struct]].
 <strong><code>token corner_variant</code></strong><br>
 <strong><code>token corner_look</code></strong>
 </td><td>
-The corner model and its variant and look.
+The corner model, as defined in <code>/def/world/prefab_corner.sii</code>, and its variant and look.
 </td></tr>
 </table>
 </td></tr>
