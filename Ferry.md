@@ -24,7 +24,7 @@ Bit 1: Cutscene</p>
 <tr><td>
 <strong><code>token ferry_name</code></strong>
 </td><td>
-Unit name of the ferry port, as defined in <code>/def/ferry</code>.
+Unit name of the ferry port, as defined in <code>/def/ferry.sii</code>.
 </td></tr>
 
 <tr><td>
