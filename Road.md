@@ -144,8 +144,7 @@ Road material for legacy roads. Has no effect on template roads.
 <strong><code>token left_railing</code></strong><br>
 <strong><code>s16 left_railing_offset</code></strong>
 </td><td>
-Railings and their offset, multiplied by 100. This is <strong>repeated three times</strong> because there are
-three models per side.
+Unit names of the railings, as defined in <code>/def/world/railing.sii</code>, and their offsets, multiplied by 100. This is <strong>repeated three times</strong> because there are three models per side.
 </td></tr>
 
 <tr><td>
