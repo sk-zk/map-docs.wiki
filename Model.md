@@ -33,7 +33,7 @@ Bit 17: Hide terrain
 <tr><td>
 <strong><code>token model</code></strong><br>
 </td><td>
-Unit name of the model.
+Unit name of the model, as defined in <code>/def/world/model.sii</code>.
 </td></tr>
 
 <tr><td>
