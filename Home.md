@@ -22,7 +22,7 @@ Each sector consists of four to six files:
 The .snd and .layer files are optional.
 
 ## Data types
-Strings in this format are UTF8 Pascal strings with a uint64 length prefix (you know, in case someone needs a sign with more than four billion characters on it one day).
+Strings in this format are UTF-8 Pascal strings with a uint64 length prefix (you know, in case someone needs a sign with more than four billion characters on it one day).
 
 A [[token]] is an 8-byte type which encodes a string of up to 12 characters from a limited character set. It's used as an identifier throughout the Prism engine.
 
