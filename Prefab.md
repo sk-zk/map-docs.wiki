@@ -182,7 +182,7 @@ See [[Vegetation sphere struct]].
 <strong><code>token corner_variant</code></strong><br>
 <strong><code>token corner_look</code></strong>
 </td><td>
-The corner model, as defined in <code>/def/world/prefab_corner.sii</code>, and its variant and look.
+The corner model, as defined in <code>/def/world/prefab_corner.sii</code>,<br> and its variant and look.
 </td></tr>
 </table>
 </td></tr>
@@ -190,8 +190,8 @@ The corner model, as defined in <code>/def/world/prefab_corner.sii</code>, and i
 <tr><td>
 <strong><code>array_struct quads</code></strong>
 </td><td>
-<p>Terrain data. See [[Quad info struct]].</p>
 <p><strong>Repeated 6 times</strong>, regardless of how many nodes or corners the prefab has.</p>
+<p>Terrain data. See [[Quad info struct]].</p>
 </td></tr>
 
 </table>
