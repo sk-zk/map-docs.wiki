@@ -112,7 +112,7 @@ Traffic rules.
 <strong><code>token left_edge_right</code></strong><br>
 <strong><code>token left_edge_left</code></strong>
 </td><td>
-Edge models.
+Edge models, as defined in <c>/def/world/road_edge.sii</c>.
 </td></tr>
 
 <tr><td>
@@ -332,7 +332,7 @@ Length of the override, in sections.
 <tr><td>
 <strong><code>token edge</code></strong>
 </td><td>
-The edge model.
+The edge model, as defined in <code>/def/world/road_edge.sii</code>.
 </td></tr>
 
 </table>
