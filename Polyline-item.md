@@ -4,7 +4,7 @@ To my great annoyance, the rotation of a node and the length of the path between
 
 ## Length
 
-I have absolutely no idea how the length calculation actually works - [I decompiled it](https://github.com/sk-zk/TruckLib/blob/master/TruckLib/ScsMap/PolylineLength.cs#L25) and now I just plug my numbers in and the right number comes out, but all this SIMD math is a black box to me.
+I have absolutely no idea how the length calculation actually works &ndash; [I decompiled it](https://github.com/sk-zk/TruckLib/blob/master/TruckLib/ScsMap/PolylineLength.cs#L25) and now I just plug my numbers in and the right number comes out, but all this SIMD math is a black box to me.
 
 ## Rotation
 The rotation value of the two nodes of a polyline item are the tangents of the spline. This rotation value can either be set manually using the Free Rotation option, or the game can calculate it automatically:
