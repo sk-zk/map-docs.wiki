@@ -45,7 +45,7 @@ List of tags.
 <tr><td>
 <strong><code>token mover_model</code></strong><br>
 </td><td>
-Unit name of the model.
+Unit name of the model, as defined in <code>/def/world/mover.sii</code>.
 </td></tr>
 
 <tr><td>
