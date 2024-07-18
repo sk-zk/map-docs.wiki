@@ -88,7 +88,8 @@ Bit 31: Center -> No detail vegetation
 <tr><td>
 <strong><code>token road_look</code></strong>
 </td><td>
-Unit name of the road.
+Unit name of the road, as defined in <code>/def/world/road_look.sii</code> (legacy)
+or <code>/def/world/road_look.template.sii</code> (template).
 </td></tr>
 
 <tr><td>
@@ -112,7 +113,7 @@ Traffic rules.
 <strong><code>token left_edge_right</code></strong><br>
 <strong><code>token left_edge_left</code></strong>
 </td><td>
-Edge models, as defined in <c>/def/world/road_edge.sii</c>.
+Edge models, as defined in <code>/def/world/road_edge.sii</code>.
 </td></tr>
 
 <tr><td>
