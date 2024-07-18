@@ -197,7 +197,7 @@ Road overlay.
 <strong><code>s16 right_model_offset</code></strong><br>
 <strong><code>s16 right_model_dist</code></strong>
 </td><td>
-<p>Model name, its offset multiplied by 100 and its distance multiplied by 100.</p>
+<p>Unit names of the models as defined in <code>/def/world/sign.sii</code>,their offsets multiplied by 100, and their distances multiplied by 100.</p>
 <p><strong>Appears twice</strong> because there are two models per side.</p>
 </td></tr>
 
