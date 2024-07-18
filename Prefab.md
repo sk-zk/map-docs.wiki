@@ -37,7 +37,7 @@ Bit 30: No terrain shadows
 <tr><td>
 <strong><code>token prefab_model</code></strong>
 </td><td>
-The unit name of the prefab.
+The unit name of the prefab, as defined in <code>/def/world/prefab.sii</code>.
 </td></tr>
 
 <tr><td>
