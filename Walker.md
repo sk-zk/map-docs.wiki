@@ -1,7 +1,9 @@
 Obsolete item for making pedestrians move along a path.
 
-Walkers have been deprecated in 1.36 and replaced with [[Movers|Mover]], but, as of 1.49,
-have not yet been removed from the game, despite no longer being used in `europe.mbd`.
+Walkers have been deprecated in 1.36 and replaced with [[Movers|Mover]], but,
+despite no longer being used in `europe.mbd`, are still functional as of 1.50.
+Adding `sub_mode_types[]: 28` to `editor_data.sii` re-enables the ability to
+place Walker items.
 
 Item ID: 0x1C (28)  
 Item file: aux
