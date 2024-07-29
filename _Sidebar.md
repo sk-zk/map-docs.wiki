@@ -27,6 +27,7 @@
   * [[Model]]
   * [[Mover]]
   * [[No Weather Area]]
+  * [[Parking]]
   * [[Prefab]]
   * [[Road]]
   * [[Service]]
