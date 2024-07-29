@@ -12,6 +12,7 @@ The map format uses the following item IDs:
 * [[No Weather Area]] = 0x0B (11)
 * [[City]] = 0x0C (12)
 * [[Hinge]] = 0x0D (13)
+* [[Parking]] = 0x0E (14) (TODO: What is this?)
 * [[Animated Model]] = 0x0F (15)
 * [[Map Overlay]] = 0x12 (18)
 * [[Ferry]] = 0x13 (19)
