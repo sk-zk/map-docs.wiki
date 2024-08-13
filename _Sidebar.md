@@ -15,6 +15,7 @@
   * [[Curve]]
   * [[Cut Plane]]
   * [[Cutscene]]
+  * [[Environment Area]]
   * [[Far Model]]
   * [[Ferry]]
   * [[Fuel Pump]]
