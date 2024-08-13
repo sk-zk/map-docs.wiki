@@ -27,7 +27,6 @@
   * [[Map Overlay]]
   * [[Model]]
   * [[Mover]]
-  * [[No Weather Area]]
   * [[Parking]]
   * [[Prefab]]
   * [[Road]]
