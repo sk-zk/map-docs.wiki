@@ -15,7 +15,9 @@ Item file: aux
 <strong><code>struct kdop_item</code></strong>
 </td><td>
 <p>See [[k-DOP item|k‐DOP-item]].</p>
-<p>No flags for this item as far as I'm aware.</p>
+<p>Flags:<br>
+Bit 0: No precipitation
+</p>
 </td></tr>
 
 <tr><td>
@@ -35,6 +37,18 @@ Changes fog behavior within the area.
 &nbsp;&nbsp;&nbsp;&nbsp;2: Tunnel  
 &nbsp;&nbsp;&nbsp;&nbsp;3: Overpass  
 &nbsp;&nbsp;&nbsp;&nbsp;4: Open area
+</td></tr>
+
+<tr><td>
+<strong><code>token climate</code></strong><br>
+</td><td>
+Unit name of the climate profile, as defined in <code></code>.
+</td></tr>
+
+<tr><td>
+<strong><code>token r_cube</code></strong><br>
+</td><td>
+Unit name of the reflection cube, as defined in <code></code>.
 </td></tr>
 
 <tr><td>
