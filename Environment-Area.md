@@ -1,3 +1,5 @@
+Renamed from No Weather Area in 1.51.
+
 Item ID: 0x0B (11)  
 Item file: aux
 
