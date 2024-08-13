@@ -42,13 +42,13 @@ Changes fog behavior within the area.
 <tr><td>
 <strong><code>token climate</code></strong><br>
 </td><td>
-Unit name of the climate profile, as defined in <code></code>.
+Unit name of the climate profile, as defined in <code>/def/climate.sii</code>.
 </td></tr>
 
 <tr><td>
 <strong><code>token r_cube</code></strong><br>
 </td><td>
-Unit name of the reflection cube, as defined in <code></code>.
+Unit name of the reflection cube, as defined in <code>/def/relightable_cubemaps.sii</code>(?).
 </td></tr>
 
 <tr><td>
