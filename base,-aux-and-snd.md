@@ -9,7 +9,7 @@ The .base, .aux and .snd files contain the items and nodes of a sector. The stru
 
 <p><strong>.aux</strong> contains the following item types:<br>
 [[Animated Model]], [[Bezier Patch]], [[Buildings]], [[Camera Path]], [[Camera Point]], [[Compound]], [[Curve]], 
-[[Far Model]], [[Gate]], [[Hinge]], [[Hookup]], [[Model]], [[Mover]], [[No Weather Area]],
+[[Environment Area]], [[Far Model]], [[Gate]], [[Hinge]], [[Hookup]], [[Model]], [[Mover]],
 [[Sign]] (if it doesn't have a traffic rule), [[Terrain]], [[Walker]].</p>
 
 <p><strong>.snd</strong> contains the following item types:<br>
