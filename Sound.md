@@ -39,7 +39,7 @@ Reverb type, as defined in <code>/def/world/sound_item_reverb.sii</code>.
 <strong><code>float area_width</code></strong><br>
 <strong><code>float&nbsp;area_height</code></strong>
 </td><td>
-Width and height of the area if the item is an ambient area or reverb area.
+Width and height of the area if the item is an ambient area or reverb area. If not, this is ignored.
 </td></tr>
 
 <tr><td>
