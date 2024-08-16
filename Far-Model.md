@@ -23,11 +23,11 @@ Bit 1: Use map items<br>
 
 <tr>
 <td>
-<strong><code>float width</code><br>
-<code>float height</code></strong>
+<strong><code>float half_size_x</code><br>
+<code>float half_size_y</code></strong>
 </td>
 <td>
-<p>Width and height of the area, in meters, in which the models will be visible.</p>
+<p>Width and height of the area, in meters, in which the models will be visible, divided by 2.</p>
 </td>
 </tr>
 
