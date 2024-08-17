@@ -1,4 +1,4 @@
-Standlone terrain segment.
+Standalone terrain.
 
 Item ID: 0x01 (1)  
 Item file: aux
