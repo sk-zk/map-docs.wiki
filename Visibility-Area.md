@@ -32,10 +32,10 @@ UID of the node of the item.
 </td></tr>
 
 <tr><td>
-<strong><code>float width</code><br>
-<code>float height</code></strong>
+<strong><code>float half_size_x</code><br>
+<code>float half_size_y</code></strong>
 </td><td>
-Width and height of the area, divided by 2.
+Width and height of the area in meters, divided by 2. 
 </td></tr>
 
 <tr><td>
