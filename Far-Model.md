@@ -18,6 +18,7 @@ Item file: aux
 <p>Flags:<br>
 Bit 0: Water reflection<br>
 Bit 1: Use map items<br>
+Bit 2: Far shadows
 </td>
 </tr>
 
