@@ -4,10 +4,12 @@ Official documentation is sparse to nonexistent, so nothing in this wiki is guar
 
 Updated for [[map format version]] **901** (game version **1.51**). Check out what's new [[here|Map format changelog]].
 
-## [[.mbd|mbd]]
+## Overview
+
+### [[.mbd|mbd]]
 The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It defines various global settings such as the scale of the map.
 
-## Sectors
+### Sectors
 The content of a map is divided into a grid of individual sectors with a size of 4000×4000 units (1 unit = 1 meter). They are stored in a subdirectory with the same name as the .mbd file.
 
 Each sector consists of four to six files:
@@ -21,7 +23,7 @@ Each sector consists of four to six files:
 
 The .snd and .layer files are optional.
 
-## Data types
+### Data types
 Strings in this format are UTF-8 Pascal strings with a uint64 length prefix (you know, in case someone needs a sign with more than four billion characters on it one day).
 
 A [[token]] is an 8-byte type which encodes a string of up to 12 characters from a limited character set. It's used as an identifier throughout the Prism engine.
