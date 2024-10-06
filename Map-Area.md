@@ -44,11 +44,8 @@ Byte 1: [[DLC guard]]
 <strong><code>u32 color</code></strong>
 </td>
 <td>
-Color of highlighted area in GPS navigation and UI map.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;0: Road<br>
-&nbsp;&nbsp;&nbsp;&nbsp;1: Light<br>
-&nbsp;&nbsp;&nbsp;&nbsp;2: Dark<br>
-&nbsp;&nbsp;&nbsp;&nbsp;3: Green
+Color of highlighted area in GPS navigation and UI map, as an index for the
+<code>map_area_color</code> array defined in <code>/def/map_data.sii</code>.
 </td>
 </tr>
 
