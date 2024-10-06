@@ -1,8 +1,8 @@
-This wiki contains some (unofficial) documentation for the binary map format of Euro Truck Simulator 2 and American Truck Simulator, using the output of the editor console command `edit_save_text` as a guideline. 
+The home of the unofficial documentation for the binary map format of Euro Truck Simulator 2 and American Truck Simulator, using the output of the editor console command `edit_save_text` as a guideline. 
 
-Nothing in this wiki is guaranteed to be 100% accurate; I'm just piecing things together as I go. 
+Official documentation is sparse to nonexistent, so nothing in this wiki is guaranteed to be 100% accurate &ndash; I'm just doing what I can to make sense of what I'm seeing.
 
-Updated for [[map format version]] **901** (game version **1.51**).
+Updated for [[map format version]] **901** (game version **1.51**). Check out what's new [[here|Map format changelog]].
 
 ## [[.mbd|mbd]]
 The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It defines various global settings such as the scale of the map.
