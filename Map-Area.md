@@ -45,7 +45,7 @@ Byte 1: [[DLC guard]]
 </td>
 <td>
 Color of highlighted area in GPS navigation and UI map, as an index for the
-<code>map_area_color</code> array defined in <code>/def/map_data.sii</code>.
+<code>map_area_*/code> arrays defined in <code>/def/map_data.sii</code>.
 </td>
 </tr>
 
