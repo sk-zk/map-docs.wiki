@@ -31,7 +31,7 @@ See [[Header]].
 <tr><td>
 <strong><code>struct kdop</code></strong>
 </td><td>
-kDOP bounds of all items (probably). See [[k-DOP bounding box|k‐DOP-bounding-box]].
+k-DOP bounds of all items (probably). See [[k-DOP bounding box|k‐DOP-bounding-box]].
 </td></tr>
 
 <tr><td>
