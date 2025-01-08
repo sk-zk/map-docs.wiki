@@ -4,4 +4,4 @@ Available characters are `\0`; 0-9; a-z; and _.
 
 TODO: Explain converting from/to this type.
 
-[Here's a C# struct](https://github.com/sk-zk/TruckLib/blob/master/TruckLib/Token.cs) for this type.
+[Here's a C# struct](https://github.com/sk-zk/TruckLib.Core/blob/master/TruckLib.Core/Token.cs) for this type.
