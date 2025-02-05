@@ -374,5 +374,11 @@ The variant.
 </table>
 </td></tr>
 
-
 </table>
+
+## Road resolution
+The resolution of a road segment and associated terrain quads can be changed with the _High-poly_ Road and _Superfine_ flags.
+
+For legacy roads, a road without either flag set has a maximum quad size of 15 m. _High-poly_ flag it to 5 m, and the mutually exclusive _Superfine_ sets it to 1 m.
+
+With template roads, only the terrain quads are affected; the road geometry does not change. In addition, _Superfine_ is not available. If set, it has the same effect as _High-poly_.
