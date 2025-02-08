@@ -31,7 +31,7 @@ Byte 1: [[DLC guard]]
 <tr>
 <td>
 <strong><code>u32 node_count</code></strong><br>
-<strong><code>array_u64 node_uids</code></strong>
+<strong><code>array_u64&nbsp;node_uids</code></strong>
 </td>
 <td>
 <p>UIDs of the nodes of the polygon.</p>
