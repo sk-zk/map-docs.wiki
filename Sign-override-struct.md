@@ -10,18 +10,18 @@
 <tr><td>
 <strong><code>u32 id</code></strong>
 </td><td>
-The ID of the sign item being changed, as defined by its <code>sign_board_template</code>.
+The ID of the sign item being changed, as defined by its <code>sign_template_*</code> unit.
 </td></tr>
 
 <tr><td>
 <strong><code>token area_name</code></strong>
 </td><td>
-The name of the sign area that is being changed (e.g. <code>ml7</code>), as defined by its <code>sign_template_board_binding</code>.
+The name of the sign area that is being changed (e.g. <code>ml7</code>), as defined the <code>area_name</code> property in its <code>sign_template_*</code> (without boards) or <code>sign_template_board_binding</code> (with boards).
 </td></tr>
 
 <tr><td>
-<strong><code>u32 attribute_count</code></strong><br>
-<strong><code>array_struct attributes</code></strong>
+<strong><code>u32&nbsp;attribute_count</code></strong><br>
+<strong><code>array_struct&nbsp;attributes</code></strong>
 </td><td>
 <p>Overridden attributes of this sign item.</p>
 <p><strong>For each attribute:</strong></p>
@@ -49,7 +49,7 @@ Data type.
 <tr><td>
 <strong><code>u32 index</code></strong>
 </td><td>
-Index of the overridden attribute in the sign item's <code>sign_template_*</code> definition.
+Index of the overridden attribute in the sign template's <code>sign_template</code> (without boards)<br>or <code>sign_board_template</code> (with boards) definition.
 </td></tr>
 
 <tr><td>
@@ -66,7 +66,7 @@ The following tags are currently found in the defs, though other supported tags 
 
 <strong><code>&lt;br&gt;</code></strong> - For line breaks.
 
-<strong><code>&lt;font&gt;</code></strong> - Does nothing on its own, but allows for scaling the text with `xscale` and `yscale` attributes.
+<strong><code>&lt;font&gt;</code></strong> - Allows for relative scaling of the text with the `xscale` and `yscale` attributes.
 
 <strong><code>&lt;sub&gt;</code> and <code>&lt;sup&gt;</code></strong> - Subscript and superscript.<br>
 This tag has the optional attribute `scale` for setting the relative scale of the text, where 1 means no change, values less than 1 are smaller, and values greater than 1 are bigger than regular text.
