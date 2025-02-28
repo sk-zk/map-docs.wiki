@@ -49,7 +49,7 @@ Data type.
 <tr><td>
 <strong><code>u32 index</code></strong>
 </td><td>
-Index of the overridden attribute in the sign template's <code>sign_template</code> (without boards)<br>or <code>sign_board_template</code> (with boards) definition.
+Index of the overridden attribute in the sign template's <code>sign_template</code><br>(without boards) or <code>sign_board_template</code> (with boards) definition.
 </td></tr>
 
 <tr><td>
