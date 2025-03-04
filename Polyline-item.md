@@ -18,4 +18,4 @@ The rotation value of the two nodes of a polyline item can either be set manuall
 
 * For a node with only one "neighbor" in either direction, its rotation is simply the angles between the direction vector of the polyline segment and the ground plane.
 
-* For a node *p1* with a "neighbor" in both directions: convert the direction *p1*-*p0* to its rotation in Euler angles, then average it with the rotation of *p2*.
+* For a node *p1* with a "neighbor" in both directions: convert the direction *p1*-*p0* to its rotation, then average it with the rotation of *p2*.
