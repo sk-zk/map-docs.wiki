@@ -11,7 +11,7 @@ The spline function used is a [Hermite spline](https://en.wikipedia.org/wiki/Cub
 
 ## Length
 
-I don't know which method the game uses to approximate the length of the spline &ndash; [I decompiled it](https://github.com/sk-zk/TruckLib/blob/master/TruckLib/ScsMap/PolylineLength.cs#L25) and now I just plug my numbers in and the right number comes out, but all this SIMD math is a black box to me. 
+I don't know which method the game uses to approximate the length of the spline &ndash; [I decompiled it](https://github.com/sk-zk/TruckLib/blob/master/TruckLib/ScsMap/PolylineLength.cs#L13) and now I just plug my numbers in and the right number comes out, but all this SIMD math is a black box to me. 
 
 ## Rotation
 The rotation value of the two nodes of a polyline item can either be set manually using the Free Rotation flag, or the game can calculate it automatically like this:
