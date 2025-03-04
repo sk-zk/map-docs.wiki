@@ -108,7 +108,7 @@ Terrain profile and coefficient.
 
 <tr><td>
 <strong><code>token right_prev_profile</code></strong><br>
-<strong><code>float right_prev_profile_coef</code></strong>
+<strong><code>float&nbsp;right_prev_profile_coef</code></strong>
 </td><td>
 Profile and coefficient for the <em>previous</em> terrain in the chain.
 
