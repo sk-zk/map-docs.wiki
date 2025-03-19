@@ -110,7 +110,7 @@ Position of the quad corner in the grid.
 <tr><td>
 <strong><code>float3 data</code></strong>
 </td><td>
-The overridden position of the quad, relative to its unmodified position.
+The overridden position of the quad, relative to the position of the backward node.
 </td></tr>
 
 <tr><td colspan="2">
