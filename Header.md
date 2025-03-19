@@ -18,13 +18,13 @@ The [[map format version]]. The current version as of 1.53 is 901.
 <tr><td>
 <strong><code>token game_id</code></strong>
 </td><td>
-Always <code>euro2</code>, in both ETS2 and ATS.
+Always <code>euro2</code>, in both ETS2 and ATS. The game will refuse to load the map if this is set to a different value.
 </td></tr>
 
 <tr><td>
 <strong><code>u32 game_map_version</code></strong>
 </td><td>
-Always 3. Don't know what this does.
+Always 3. Don't know what this does. The game will refuse to load the map if this is set to a higher value, but lower values are accepted.
 </td></tr>
 
 </table>
