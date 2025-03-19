@@ -104,7 +104,7 @@ Amount of terrain vertex offsets.
 <strong><code>u16 offset_pos_x</code></strong><br>
 <strong><code>u16 offset_pos_y</code></strong><br>
 </td><td>
-Position of the quad corner in the grid.
+Coordinates of the quad corner in the grid.
 </td></tr>
 
 <tr><td>
@@ -133,7 +133,7 @@ Not sure what these normals do exactly, but the structure is the same as above.
 <strong><code>u16 offset_pos_x</code></strong><br>
 <strong><code>u16 offset_pos_y</code></strong><br>
 </td><td>
-Position of the quad corner in the grid.
+Coordinates of the quad corner in the grid.
 </td></tr>
 
 <tr><td>
