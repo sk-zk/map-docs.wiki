@@ -22,7 +22,7 @@ Always <code>euro2</code>, in both ETS2 and ATS. The game will refuse to load th
 </td></tr>
 
 <tr><td>
-<strong><code>u32 game_map_version</code></strong>
+<strong><code>u32&nbsp;game_map_version</code></strong>
 </td><td>
 Always 3. Don't know what this does. The game will refuse to load the map if this is set to a higher value, but lower values are accepted.
 </td></tr>
