@@ -1,6 +1,9 @@
 Changes in the map format that are known to me, starting with 900&rarr;901.
 
 ## 901
+### [[Curve]]
+* The "low poly vegetation" flag has been renamed "low detail". When enabled, all models change into their low LOD variant instead of just vegetation like before.
+
 ### [[Environment Area]]
 * No Weather Area has been renamed Environment Area.
 * This item has gained properties for setting the climate and reflection cube as well as a new flag for disabling precipitation.
@@ -10,3 +13,9 @@ Changes in the map format that are known to me, starting with 900&rarr;901.
 
 ### [[Map Area]]
 * Colors are [no longer hardcoded](https://modding.scssoft.com/wiki/Games/ETS2/Modding_guides/1.51#Map_area_item), but an index into the `map_area_*` arrays defined in `/def/map_data.sii`.
+
+### [[Prefab]]
+* Prefabs gain a "merge roads" flag which is labeled experimental.
+
+### [[Terrain]]
+* Terrains now have a "adaptive tessellation" flag (initially called "superfine tessellation" in 1.51).
