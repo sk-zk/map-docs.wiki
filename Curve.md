@@ -114,7 +114,7 @@ Look of the curve model, if applicable.
 <strong><code>u32 height_offset_count</code></strong><br>
 <strong><code>array_float&nbsp;height_offsets</code></strong>
 </td><td>
-Defines offsets for individual elements of the building.
+Defines offsets for individual elements of the curve.
 
 Offsets are applied to elements in order. For instance, if you want the third element to have an offset of 5, the content of the array should be [0, 0, 5].
 
