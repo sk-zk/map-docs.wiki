@@ -19,6 +19,7 @@ Bit 0: Tunnel   <br>
 Bit 1: Custom semaphores    <br>
 Bit 2: No collision    <br>
 Bit 5: Secret  <br>
+Bit 6: Merge roads  <br>
 Bit 16: No boundary    <br>
 Bit 17: Hide in UI map    <br>
 Bit 18: State border (unused)  <br>
