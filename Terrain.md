@@ -45,6 +45,7 @@ Bit 13: Low poly vegetation
 Bit 14: Ignore cut planes  
 Bit 16: No terrain shadows  
 Bit 18: Smooth detail vegetation  
+Bit 19: Adaptive tesselation
 Bits 24-25: Left -> terrain noise  
 Bits 26-27: Left -> terrain transition  
 Bit 28: Left -> vegetation collision  
