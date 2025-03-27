@@ -1,5 +1,7 @@
 A [[prefab slave item|Prefab#u32-slave_count]] which is placed for several spawn point types of a [[prefab]] model.
 
+This item can also be placed by itself, but it will always appear as a gas station trigger regardless of the actual spawn point type set.
+
 Item ID: 0x07 (7)  
 Item file: base
 
