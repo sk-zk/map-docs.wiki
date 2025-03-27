@@ -22,13 +22,13 @@ Bit 31: Always 1.</p>
 <tr><td>
 <strong><code>token company_name</code></strong>
 </td><td>
-Name of the company.
+Unit name of the company, as defined in <code>/def/company/&lt;company&gt;.sui</code>.
 </td></tr>
 
 <tr><td>
 <strong><code>token city_name</code></strong>
 </td><td>
-<p>The city this company is in, as defined in <code>/def/city.sii</code>.</p>
+<p>The city this company is located in, as defined in <code>/def/city.sii</code>.</p>
 <p>If the company is not inside a [[City]] item, the game will display the error message "Company at position x;y;z is not inside city area".</p>
 </td></tr>
 
@@ -42,7 +42,7 @@ The UID of the prefab this item is linked to.
 <strong><code>u64 node_uid</code></strong>
 </td><td>
 <p>The UID of the main node of this item.</p>
-<p>This node is linked to the CompanyPoint spawn point type of the prefab model.</p>
+<p>This node is linked to the <code>CompanyPoint</code> spawn point type of the prefab model.</p>
 </td></tr>
 
 <tr><td>
