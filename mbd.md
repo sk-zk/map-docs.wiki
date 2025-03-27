@@ -56,7 +56,7 @@ Don't know. Always 0xB2C0C0DE (2998976734)?
 </td></tr>
 
 <tr><td>
-<strong><code>float time_compression_normal</code></strong>
+<strong><code>float&nbsp;time_compression_normal</code></strong>
 </td><td>
 Sets the map scale outside [[City]] areas.
 </td></tr>
