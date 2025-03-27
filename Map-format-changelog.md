@@ -1,4 +1,4 @@
-Changes in the map format that are known to me, starting with 900&rarr;901.
+Changes to the map format that are known to me, starting with 900&rarr;901.
 
 ## 901
 ### [[Curve]]
