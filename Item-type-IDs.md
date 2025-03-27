@@ -1,6 +1,6 @@
 The map format uses the following item IDs:
 
-|ID|Item|
+|Item|ID|
 |-|-|
 |[[Terrain]]|0x01 (1)|
 |[[Buildings]]|0x02 (2)|
