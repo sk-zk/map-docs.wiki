@@ -68,7 +68,7 @@ Sets the map scale inside [[City]] areas.
 </td></tr>
 
 <tr><td>
-<strong><code>u8 europe_map_ui_corrections</code></strong>
+<strong><code>u8&nbsp;europe_map_ui_corrections</code></strong>
 </td><td>
 Boolean; is enabled in <code>europe.mbd</code>. Nobody seems to know definitively what this does, but
 I'm guessing it might be related to Britain having a different scale in ETS2.
