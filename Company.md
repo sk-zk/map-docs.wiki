@@ -62,7 +62,16 @@ Bits 0-3: The spawn point type.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;2: Parking spot (medium)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;3: Parking spot (difficult)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;4: Trailer spawn point<br>
-Bits 4-7: Sometimes 1111, sometimes 1000. Don't know what this means.
+&nbsp;&nbsp;&nbsp;&nbsp;5: Load point(?)<br>
+Bits 4-7: Trailer length from 14 m (0000) to 28 m (1110). 1111 means unlimited.<br>
+Bits 16-19: Trailer type.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;0: Any trailer<br>
+&nbsp;&nbsp;&nbsp;&nbsp;1: Box trailer<br>
+&nbsp;&nbsp;&nbsp;&nbsp;2: Tank trailer<br>
+&nbsp;&nbsp;&nbsp;&nbsp;3: Dump & Bulk<br>
+&nbsp;&nbsp;&nbsp;&nbsp;4: Platform, Log & Container<br>
+&nbsp;&nbsp;&nbsp;&nbsp;5: Livestock<br>
+&nbsp;&nbsp;&nbsp;&nbsp;6: Log trailer<br>
 </p>
 </td></tr>
 
