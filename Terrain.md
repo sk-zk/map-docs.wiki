@@ -40,7 +40,7 @@ Bit 8: Invert railing
 Bit 9: No collision  
 Bit 10: No boundary  
 Bit 11: Right -> No detail vegetation  
-Bit 12: Stretch terrain (obsolete)
+Bit 12: Stretch terrain (obsolete)  
 Bit 13: Low poly vegetation  
 Bit 14: Ignore cut planes  
 Bit 16: No terrain shadows  
