@@ -43,7 +43,7 @@ Bit 4: Low poly only
 </td></tr>
 
 <tr><td>
-<strong><code>string hookup_name</code></strong>
+<strong><code>string hookup_unit_name</code></strong>
 </td><td>
 Name of the model pool.
 </td></tr>
