@@ -254,6 +254,12 @@ The seed used for placing vegetation.
 </td></tr>
 
 <tr><td>
+<strong><code>float previous_length</code></strong>
+</td><td>
+Sum of the lengths of all preceding road items.
+</td></tr>
+
+<tr><td>
 <strong><code>token center_vegetation</code></strong>
 </td><td>
 Vegetation type for the center.
