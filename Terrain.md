@@ -69,12 +69,15 @@ Don't know what this does
 <tr><td>
 <strong><code>float length</code></strong>
 </td><td>
-
 Cached length of the terrain segment. See [[Polyline item]].
 
-The minimum length of a terrain is step size / 2.
+The minimum length of a terrain is step size / 2; the maximum length of a terrain is 99999 m.
+</td></tr>
 
-The maximum length of a terrain is 99999 m.
+<tr><td>
+<strong><code>float previous_length</code></strong>
+</td><td>
+Sum of the lengths of all preceding terrain items.
 </td></tr>
 
 <tr><td>
