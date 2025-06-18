@@ -1,5 +1,12 @@
 Changes to the map format that are known to me, starting with 900&rarr;901.
 
+## 903
+### [[Road]]
+* The data part has a new field, `previous_length`, containing the sum of the lengths of all road items connected to this one in backward direction.
+
+### [[Terrain]]
+* There is a new field, `previous_length`, containing the sum of the lengths of all terrain items connected to this one in backward direction.
+
 ## 901
 ### [[Curve]]
 * The "low poly vegetation" flag has been renamed "low detail". When enabled, all models change into their low LOD variant instead of just vegetation like before.
