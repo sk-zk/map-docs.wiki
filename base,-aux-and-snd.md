@@ -44,6 +44,8 @@ Contains the items of the sector. Each entry starts with a [[k-DOP item|k‐DOP-
 <strong><code>array_struct&nbsp;nodes</code></strong>
 </td><td>
 Contains the [[nodes|Node]] of the items in this file.
+
+The order in which nodes are stored is unimportant, but they are typically sorted by UID in ascending order.
 </td></tr>
 
 <tr><td>
