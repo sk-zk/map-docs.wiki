@@ -1,4 +1,4 @@
-The .base, .aux and .snd files contain the items and nodes of a sector. The structure of all three files is identical; the only difference is which item types they contain.
+The .base, .aux, and .snd files of a sector contain its items and nodes. The structure of all three files is identical; the only difference is which item types they contain.
 
 ## Item types
 
@@ -16,6 +16,9 @@ The .base, .aux and .snd files contain the items and nodes of a sector. The stru
 [[Sound]]</p>
 
 The .snd file is optional; .base and .aux must be present even if only one of them contains items.
+
+### Far Models
+There is one exception to this: if a [[Bezier Patch]], [[Buildings]], [[Curve]], [[Model]], or [[Terrain]] is parented by a [[Far Model]], the item is written to .base instead of .aux.
 
 ## Structure
 
