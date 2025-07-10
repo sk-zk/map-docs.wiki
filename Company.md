@@ -20,7 +20,7 @@ Bit 31: Always 1.</p>
 </td></tr>
 
 <tr><td>
-<strong><code>token linked_city_name</code></strong>
+<strong><code>token&nbsp;linked_city_name</code></strong>
 </td><td>
 <p>The city this company is located in, as defined in <code>/def/city.sii</code>.</p>
 <p>If the company is not inside a [[City]] item, the game will display the error message "Company at position x;y;z is not inside city area".</p>
