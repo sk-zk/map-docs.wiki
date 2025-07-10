@@ -1,3 +1,5 @@
+Used at the start of the [[Bus Stop]] and [[Company]] items. 
+
 ## Structure
 <table>
 
@@ -15,7 +17,7 @@
 <tr><td>
 <strong><code>token&nbsp;linked_city_name</code></strong>
 </td><td>
-<p>The city this prefab is located in, as defined in <code>/def/city.sii</code>.</p>
+<p>The city the prefab is located in, as defined in <code>/def/city.sii</code>.</p>
 </td></tr>
 
 <tr><td>
