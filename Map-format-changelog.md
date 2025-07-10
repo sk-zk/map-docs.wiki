@@ -1,6 +1,12 @@
 Changes to the map format that are known to me, starting with 900&rarr;901.
 
 ## 903
+### [[Bus Stop]]
+* The item has been restructured to start with the new `economy_link_item` struct.
+
+### [[Company]]
+* The item has been restructured to start with the new `economy_link_item` struct.
+
 ### [[Road]]
 * The data part has a new field, `previous_length`, containing the sum of the lengths of all road items connected to this one in backward direction.
 
