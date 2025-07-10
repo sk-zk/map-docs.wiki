@@ -1,4 +1,4 @@
-A [[prefab slave item|Prefab#u32-slave_count]] which is placed for the `BusStation` spawn point type of a [[prefab]] model.
+A prefab slave item which is placed for the `BusStation` spawn point type of a [[prefab]] model.
 
 Item ID: 0x25 (37)  
 Item file: base
