@@ -1,4 +1,4 @@
-A [[prefab slave item|Prefab#u32-slave_count]] for company [[prefabs|Prefab]].
+A prefab slave item for company [[prefabs|Prefab]].
 
 Item ID: 0x06 (6)  
 Item file: base
