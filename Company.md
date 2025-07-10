@@ -12,24 +12,11 @@ Item file: base
 </thead>
 
 <tr><td>
-<strong><code>struct kdop_item</code></strong>
+<strong><code>struct economy_link_item</code></strong>
 </td><td>
-<p>See [[k-DOP item|k‐DOP-item]].</p>
+<p>See [[Economy Link struct]].</p>
 <p>Flags:<br>
 Bit 31: Always 1.</p>
-</td></tr>
-
-<tr><td>
-<strong><code>token&nbsp;linked_city_name</code></strong>
-</td><td>
-<p>The city this company is located in, as defined in <code>/def/city.sii</code>.</p>
-<p>If the company is not inside a [[City]] item, the game will display the error message "Company at position x;y;z is not inside city area".</p>
-</td></tr>
-
-<tr><td>
-<strong><code>u64 linked_item_uid</code></strong>
-</td><td>
-The UID of the prefab this item is linked to.
 </td></tr>
 
 <tr><td>
