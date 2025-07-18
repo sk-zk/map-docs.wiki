@@ -29,14 +29,14 @@ Bit 18: Secret trigger<br>
 
 <tr><td>
 <strong><code>u32 tags_count</code></strong><br>
-<strong><code>array_token item_tags</code></strong>
+<strong><code>array_token&nbsp;item_tags</code></strong>
 </td><td>
 List of tags.
 </td></tr>
 
 <tr><td>
 <strong><code>u32 node_count</code></strong><br>
-<strong><code>array_u64 node_uid</code></strong>
+<strong><code>array_u64&nbsp;node_uid</code></strong>
 </td><td>
 <p>UIDs of the nodes of this item.</p>
 <p>If there are two nodes, the trigger area is a cylinder, with the first node defining its center and the second node defining one point on its circumference.<br>
