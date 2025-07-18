@@ -1,3 +1,5 @@
+Represents trigger action parameters in the [[Trigger]] and [[Cutscene]] items.
+
 ## Structure
 
 <table>
