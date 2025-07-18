@@ -13,7 +13,7 @@
 </td><td>
 Float parameters.
 
-If num_param_count is 0xFFFFFFFF, there are no custom parameters of any type and none of the following fields are present.
+If <code>num_param_count</code> is 0xFFFFFFFF, there are no custom parameters of any type and none of the following fields are present.
 </td></tr>
 
 
