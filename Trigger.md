@@ -38,35 +38,16 @@ List of tags.
 <strong><code>u32 node_count</code></strong><br>
 <strong><code>array_u64 node_uid</code></strong>
 </td><td>
-UIDs of the nodes of this item.
+<p>UIDs of the nodes of this item.</p>
+<p>If there are two nodes, the trigger is a cylinder, with the first node defining its center and the second node defining one point on its circumference.<br>
+Otherwise, the nodes define the circumference of a prism.</p>
 </td></tr>
 
 <tr><td>
 <strong><code>u32 action_count</code></strong><br>
 <strong><code>array_struct actions</code></strong>
 </td><td>
-The action(s) this trigger will start.
-<table>
-
-<thead>
-<th>Field(s)</th>
-<th>Description</th>
-</thead>
-
-<tr><td>
-<strong><code>token name</code></strong>
-</td><td>
-Unit name of the trigger action, as defined in <code>/def/world/trigger_action.sii</code>.
-</td></tr>
-
-<tr><td>
-<strong><code>struct custom_params</code></strong>
-</td><td>
-See [[Action Parameters Struct]].
-</td></tr>
-
-</table>
-
+The trigger action(s) this trigger will start; see [[Action Struct]].
 </td></tr>
 
 </table>
