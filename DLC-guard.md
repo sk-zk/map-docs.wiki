@@ -20,6 +20,9 @@ Current DLC guard values:
 * 17 = West Balkans and East
 * 18 = West Balkans and Black Sea
 * 19 = Feldbinder
+* 20: Greece
+* 21: Greece and East Balkans
+* 22: Greece and West Balkans
 
 ## American Truck Simulator
 * 1 = Nevada
@@ -41,5 +44,27 @@ Current DLC guard values:
 * 17 = Colorado and Wyoming
 * 18 = Idaho and Wyoming
 * 19 = Utah and Wyoming
-
-(TODO update this)
+* 20: Texas
+* 21: Texas and New Mexico
+* 22: Montana
+* 23: Montana and Idaho
+* 24: Montana and Wyoming
+* 25: Oklahoma
+* 26: Oklahoma and Colorado
+* 27: Oklahoma and New Mexico
+* 28: Oklahoma and Texas
+* 29: Kansas
+* 30: Kansas and Colorado
+* 31: Kansas and Oklahoma
+* 32: Nebraska
+* 33: Nebraska and Colorado
+* 34: Nebraska and Kansas
+* 35: Nebraska and Wyoming
+* 36: Arkansas
+* 37: Arkansas and Oklahoma
+* 38: Arkansas and Texas
+* 39: Missouri
+* 40: Missouri and Arkansas
+* 41: Missouri and Kansas
+* 42: Missouri and Nebraska
+* 43: Missouri and Oklahoma
