@@ -39,8 +39,10 @@ List of tags.
 <strong><code>array_u64 node_uid</code></strong>
 </td><td>
 <p>UIDs of the nodes of this item.</p>
-<p>If there are two nodes, the trigger is a cylinder, with the first node defining its center and the second node defining one point on its circumference.<br>
+<p>If there are two nodes, the trigger area is a cylinder, with the first node defining its center and the second node defining one point on its circumference.<br>
+If there is only one node, this item is a legacy version of the former with an additional range parameter at the end.<br>
 Otherwise, the nodes define the circumference of a prism.</p>
+<p>The rotation of nodes is ignored; its y coordinates influence the height of the trigger area.</p>
 </td></tr>
 
 <tr><td>
@@ -48,6 +50,12 @@ Otherwise, the nodes define the circumference of a prism.</p>
 <strong><code>array_struct actions</code></strong>
 </td><td>
 The trigger action(s) this trigger will start; see [[Action Struct]].
+</td></tr>
+
+<tr><td>
+<strong><code>float trigger_range</code></strong>
+</td><td>
+Radius of legacy triggers; only present if this item has only one node.
 </td></tr>
 
 </table>
