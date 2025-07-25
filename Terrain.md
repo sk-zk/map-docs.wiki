@@ -70,7 +70,7 @@ and forward nodes respectively.
 <tr><td>
 <strong><code>float length</code></strong>
 </td><td>
-Cached length of the terrain segment. See [[Polyline item]].
+Cached length of the terrain segment; see [[Polyline item]]. <code>node0_offset</code> and <code>node1_offset</code> are ignored.
 
 The minimum length of a terrain is step size / 2; the maximum length of a terrain is 99999 m.
 </td></tr>
