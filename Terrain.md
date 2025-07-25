@@ -63,7 +63,8 @@ UID of the backward and forward node of the item.
 <strong><code>float3 node0_offset</code></strong><br>
 <strong><code>float3 node1_offset</code></strong>
 </td><td>
-Don't know what this does
+When the terrain geometry is generated, these offsets are added to the positions of the backward
+and forward nodes respectively.
 </td></tr>
 
 <tr><td>
