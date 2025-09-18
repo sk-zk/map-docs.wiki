@@ -12,7 +12,7 @@ The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It defines various g
 ### Sectors
 The content of a map is divided into a grid of individual sectors with a size of 4000×4000 units (1 unit = 1 meter). They are stored in a subdirectory with the same name as the .mbd file.
 
-Each sector consists of four to six files:
+Each sector comprises four to six files:
 
 * the [[.base, .aux and .snd|base, aux and snd]] files, which contain the items and nodes of the sector.
  The structure of all three files is identical; the only difference is which item types they contain.
