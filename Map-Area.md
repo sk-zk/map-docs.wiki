@@ -19,7 +19,7 @@ Item file: base
 <p>Flags:<br>
 Bit 0: Draw over<br>
 Bit 1: Draw outline<br>
-Bit 3: Type of map area:<br>
+Bit 3: Map area type<br>
 &nbsp;&nbsp;&nbsp;&nbsp;0: Draws a polygon onto the UI map. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;1: Navigation for marking entrance of big rest areas etc.<br>  
 Bit 4: Secret area<br>
