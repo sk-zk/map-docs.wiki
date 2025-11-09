@@ -45,9 +45,16 @@ Bit 0: Is red node
 Bit 1: Is country border  
 Bit 2: Free rotation  
 Bit 3: Is curve locator  
+Bit 4: Player vehicle type change  
+Bit 5: Forward item: Truck  
+Bit 6: Forward item: Bus  
+Bit 7: Forward item: Car  
 Byte 1: Forward country ID  
 Byte 2: Backward country ID  
-Bit 26: Locked
+Bit 26: Locked  
+Bit 28: Backward item: Truck  
+Bit 29: Backward item: Bus  
+Bit 30: Backward item: Car
 
 Country IDs can be found in <code>/def/country</code>.
 </td></tr>
