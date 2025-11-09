@@ -1,3 +1,5 @@
+A node is a point with a position and rotation. Map items reference nodes to define their location in the map.
+
 ## Structure
 <table>
 
