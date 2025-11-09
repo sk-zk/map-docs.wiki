@@ -2,7 +2,7 @@ Unofficial documentation for the binary map format of Euro Truck Simulator 2 and
 
 Since official documentation is sparse to nonexistent, nothing in this wiki is guaranteed to be 100% accurate &ndash; I do what I can, but I don't have access to the source either, so there will always be some amount of errors, omissions, and educated guesses.
 
-Updated for [[map format version]] **903** (game version **1.55/1.56**). Check out what's new [[here|Map format changelog]].
+Updated for [[map format version]] **905** (game version **1.57**). Check out what's new [[here|Map format changelog]].
 
 ## Overview
 
