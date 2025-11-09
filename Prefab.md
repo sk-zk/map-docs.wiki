@@ -148,7 +148,7 @@ The model look.
 </td></tr>
 
 <tr><td>
-<strong><code>u32 vegetation_part_count</code></strong><br>
+<strong><code>u32&nbsp;vegetation_part_count</code></strong><br>
 <strong><code>array_struct vegetation_parts</code></strong>
 </td><td>
 List of vegetation parts.
