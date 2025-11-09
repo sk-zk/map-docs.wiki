@@ -1,6 +1,6 @@
 Changes to the map format that are known to me, starting with 900&rarr;901.
 
-## 905
+## 905 (1.57 beta)
 ### [[DLC guard]]
 * DLC guard values for Nordic Horizons (ETS2) and Louisiana (ATS) have been added.
 
@@ -13,7 +13,7 @@ which kind of vehicle a player can drive onto the parented roads or prefabs with
 * The data part gains four fields, `right_edge_right_look` etc., for specifying the look of the road's edge models.
 * The edge override struct also gains a `look` field.
 
-## 903
+## 903 (1.55)
 ### [[Bus Stop]]
 * The item has been restructured to start with the new `economy_link_item` struct.
 
@@ -26,7 +26,7 @@ which kind of vehicle a player can drive onto the parented roads or prefabs with
 ### [[Terrain]]
 * There is a new field, `previous_length`, containing the sum of the lengths of all terrain items connected to this one in backward direction.
 
-## 901
+## 901 (1.51)
 ### [[Curve]]
 * The "low poly vegetation" flag has been renamed "low detail". When enabled, all models change into their low LOD variant instead of just vegetation like before.
 
