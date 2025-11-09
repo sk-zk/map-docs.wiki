@@ -325,7 +325,7 @@ List of enabled additional parts.
 </td></tr>
 
 <tr><td>
-<strong><code>u16 position</code></strong>
+<strong><code>s16 position</code></strong>
 </td><td>
 Index (in forward direction) of the section where the override begins.
 </td></tr>
@@ -340,6 +340,12 @@ Length of the override, in sections.
 <strong><code>token edge</code></strong>
 </td><td>
 The edge model, as defined in <code>/def/world/road_edge.sii</code>.
+</td></tr>
+
+<tr><td>
+<strong><code>token look</code></strong>
+</td><td>
+Look of the edge model.</code>.
 </td></tr>
 
 </table>
