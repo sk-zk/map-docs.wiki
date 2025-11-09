@@ -2,7 +2,7 @@ Changes to the map format that are known to me, starting with 900&rarr;901.
 
 ## 905
 ### [[DLC guard]]
-* DLC guard values for Nordic Horizons have been added.
+* DLC guard values for Nordic Horizons (ETS2) and Louisiana (ATS) have been added.
 
 ## 903
 ### [[Bus Stop]]
