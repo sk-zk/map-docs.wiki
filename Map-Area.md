@@ -23,6 +23,7 @@ Bit 3: Map area type<br>
 &nbsp;&nbsp;&nbsp;&nbsp;0: Draws a polygon onto the UI map. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;1: Navigation for marking entrance of big rest areas etc.<br>  
 Bit 4: Secret area<br>
+Bit 5: Draw under<br>
 Byte 1: [[DLC guard]]
 </p>
 </td>
