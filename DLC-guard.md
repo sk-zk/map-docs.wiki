@@ -74,3 +74,6 @@ Current DLC guard values:
 * 44: Iowa
 * 45: Iowa and Missouri
 * 46: Iowa and Nebraska
+* 47: Louisiana
+* 48: Louisiana and Arkansas
+* 49: Louisiana and Texas
