@@ -4,6 +4,10 @@ Changes to the map format that are known to me, starting with 900&rarr;901.
 ### [[DLC guard]]
 * DLC guard values for Nordic Horizons (ETS2) and Louisiana (ATS) have been added.
 
+### [[Node]]
+* In preparation for the upcoming Coach Bus and Road Trip DLCs, nodes have seven new flags for restricting
+which kind of vehicle a player can drive onto the parented roads or prefabs with.
+
 ### [[Road]]
 * There is a new flag, "center blocked".
 * The data part gains four fields, `right_edge_right_look` etc., for specifying the look of the road's edge models.
