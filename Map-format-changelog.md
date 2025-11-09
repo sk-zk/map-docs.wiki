@@ -1,5 +1,9 @@
 Changes to the map format that are known to me, starting with 900&rarr;901.
 
+## 905
+### [[DLC guard]]
+* DLC guard values for Nordic Horizons have been added.
+
 ## 903
 ### [[Bus Stop]]
 * The item has been restructured to start with the new `economy_link_item` struct.
