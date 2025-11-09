@@ -367,7 +367,7 @@ Look of the edge model.</code>.
 </td></tr>
 
 <tr><td>
-<strong><code>u16 position</code></strong>
+<strong><code>s16 position</code></strong>
 </td><td>
 Index (in forward direction) of the section where the override begins.
 </td></tr>
