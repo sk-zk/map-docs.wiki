@@ -30,7 +30,7 @@ The rotation of the node.
 </td><td>
 <p>UIDs of the backward and forward items.</p>
 <p>For polyline items such as [[roads|Road]], the backward item is the item "behind" the node and
-the forward item is the item "in front of" the node.</p>
+the forward item is the item "in front of" the node relative to the direction of the referenced roads.</p>
 <p>For [[prefabs|Prefab]], nodes with nothing attached to them hold the prefab as forward item. When a polyline item is attached to a prefab node, whether the prefab is the backward or forward item depends on the direction of the attached item. When another prefab is attached to a prefab node, 
 the order is irrelevant unless one of the nodes is the origin, which must hold its prefab as the forward item.</p>
 <p>For single node items or path items, the forward item is the item and the backward item is null.</p>
