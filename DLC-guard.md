@@ -23,6 +23,9 @@ Current DLC guard values:
 * 20: Greece
 * 21: Greece and East Balkans
 * 22: Greece and West Balkans
+* 23: Nordic
+* 24: Nordica nd Baltic
+* 25: Nordic and Scandinavia
 
 ## American Truck Simulator
 * 1: Nevada
