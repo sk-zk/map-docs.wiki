@@ -64,6 +64,7 @@ Bit 30: Stretch terrain (obsolete)
 Bit 0: Low poly vegetation  
 Bit 1: Superfine (legacy system flag)  
 Bit 2: Ignore cut planes  
+Bit 4: Center blocked  
 Bit 5: Right -> model 1 -> Shift  
 Bit 6: Right -> model 1 -> Shift  
 Bit 7: No terrain shadows  
