@@ -1,6 +1,6 @@
 Changes to the map format that are known to me, starting with 900&rarr;901.
 
-## 905 (1.57 beta)
+## 905 (1.57)
 ### [[DLC guard]]
 * DLC guard values for Nordic Horizons (ETS2) and Louisiana (ATS) have been added.
 
