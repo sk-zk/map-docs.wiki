@@ -1,6 +1,6 @@
 Unofficial documentation for the binary map format of Euro Truck Simulator 2 and American Truck Simulator, using the output of the editor console command `edit_save_text` as a guideline. 
 
-Since official documentation is sparse to nonexistent, nothing in this wiki is guaranteed to be 100% accurate &ndash; I do what I can, but I don't have access to the source either, so there will always be some amount of errors, omissions, and educated guesses.
+Since official documentation is sparse to nonexistent, nothing in this wiki is guaranteed to be 100% accurate &ndash; I don't have access to the source either, so there will always be some amount of errors, omissions, and educated guesses.
 
 Updated for [[map format version]] **905** (game version **1.57**). Check out what's new [[here|Map format changelog]].
 
