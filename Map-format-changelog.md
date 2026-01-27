@@ -1,8 +1,11 @@
 Changes to the map format that are known to me, starting with 900&rarr;901.
 
 ## 906 (1.58)
+### [[Sign]]
+* Sign items gain the ability to override sign board properties.
+
 ### [[Vegetation Struct]]
-* The vegetation struct used in several items has an additional scale value: 180 to 200%.
+* The vegetation struct used in several item types has an additional scale value: 180 to 200%.
 
 ## 905 (1.57)
 ### [[DLC guard]]
