@@ -387,6 +387,14 @@ The variant.
 </table>
 </td></tr>
 
+<tr><td>
+<strong><code>token right_edge_right_look</code></strong><br>
+<strong><code>token right_edge_left_look</code></strong><br>
+<strong><code>token left_edge_right_look</code></strong><br>
+<strong><code>token left_edge_left_look</code></strong>
+</td><td>
+Specifies the look of the edge models.
+</td></tr>
 </table>
 
 ## Road resolution
