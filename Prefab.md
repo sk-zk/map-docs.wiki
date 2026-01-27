@@ -94,7 +94,7 @@ This number is an index for the ppd file, not the node list above.
 </td></tr>
 
 <tr><td>
-<strong><code>array_struct node_infos</code></strong>
+<strong><code>array_struct&nbsp;node_infos</code></strong>
 </td><td>
 <strong>Repeated for each node:</strong><br>
 <table>
@@ -162,7 +162,7 @@ The seed used for placing vegetation.
 
 <tr><td>
 <strong><code>u32 veg_sphere_count</code></strong><br>
-<strong><code>array_struct veg_spheres</code></strong>
+<strong><code>array_struct&nbsp;veg_spheres</code></strong>
 </td><td>
 See [[Vegetation sphere struct]].
 </td></tr>
