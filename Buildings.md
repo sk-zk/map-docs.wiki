@@ -64,8 +64,8 @@ Stretches the scheme along the path. For some buildings, this stretches the mode
 </td></tr>
 
 <tr><td>
-<strong><code>u32 building_height_offset_count</code></strong><br>
-<strong><code>array_float building_height_offsets</code></strong>
+<strong><code>u32&nbsp;building_height_offset_count</code></strong><br>
+<strong><code>array_float&nbsp;building_height_offsets</code></strong>
 </td><td>
 <p>Defines offsets for individual elements of the building.</p>
 <p>Offsets are applied to elements in order. For instance, if you want the third element to have an offset of 5, the content of the array should be [0, 0, 5].</p>
