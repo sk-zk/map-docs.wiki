@@ -50,5 +50,8 @@ which kind of vehicle a player can drive onto the parented roads or prefabs with
 ### [[Prefab]]
 * Prefabs gain a "merge roads" flag which is labeled experimental.
 
+### [[Sign]]
+* The sign item has new "no collision" flag.
+
 ### [[Terrain]]
 * Terrains now have a "adaptive tessellation" flag (initially called "superfine tessellation" in 1.51).
