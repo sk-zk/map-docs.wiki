@@ -1,5 +1,9 @@
 Changes to the map format that are known to me, starting with 900&rarr;901.
 
+## 906 (1.58)
+### [[Vegetation Struct]]
+* The vegetation struct used in several items has an additional scale value: 180 to 200%.
+
 ## 905 (1.57)
 ### [[DLC guard]]
 * DLC guard values for Nordic Horizons (ETS2) and Louisiana (ATS) have been added.
