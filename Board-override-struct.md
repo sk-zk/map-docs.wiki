@@ -10,7 +10,7 @@
 <tr><td>
 <strong><code>token area_name</code></strong>
 </td><td>
-The name of the sign area that is being changed (e.g. <code>ml7</code>), as defined the <code>area_name</code> property in its <code>sign_template_*</code> (without boards) or <code>sign_template_board_binding</code> (with boards).
+The name of the sign area that is being changed (e.g. <code>ml7</code>), as defined the <code>area_name</code> property in its <code>sign_template_*</code> or <code>sign_template_board_binding</code>.
 </td></tr>
 
 <tr><td>
