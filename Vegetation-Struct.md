@@ -39,8 +39,8 @@ Scale of vegetation models.
 &nbsp;&nbsp;&nbsp;&nbsp;4: 35% to 50%  
 &nbsp;&nbsp;&nbsp;&nbsp;5: 100%  
 &nbsp;&nbsp;&nbsp;&nbsp;6: 80%  
-&nbsp;&nbsp;&nbsp;&nbsp;7: 60% 
-&nbsp;&nbsp;&nbsp;&nbsp;8: 180 to 200% 
+&nbsp;&nbsp;&nbsp;&nbsp;7: 60%  
+&nbsp;&nbsp;&nbsp;&nbsp;8: 180 to 200%  
 </td></tr>
 
 <tr><td>
