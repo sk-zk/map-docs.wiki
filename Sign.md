@@ -92,10 +92,17 @@ For template signs, this is the name of the template, as defined in <code>/def/s
 </thead>
 
 <tr><td>
+<strong><code>u32 board_override_count</code></strong><br>
+<strong><code>array_struct board_overrides</code></strong>
+</td><td>
+Board overrides. See [[Board override struct]].
+</td></tr>
+
+<tr><td>
 <strong><code>u32 item_count</code></strong><br>
 <strong><code>array_struct items</code></strong>
 </td><td>
-Override items. See [[Sign override struct]].
+Field overrides. See [[Sign override struct]].
 </td></tr>
 </table>
 </td></tr>
