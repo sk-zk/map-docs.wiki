@@ -17,7 +17,8 @@ Item file: base if the sign has a traffic rule associated with it; aux otherwise
 Flags:  
 Bit 24: Follow road direction  
 Bit 26: Water reflection  
-Bit 27: Ignore cut planes
+Bit 27: Ignore cut planes  
+Bit 30: No collision  
 </td></tr>
 
 <tr><td>
