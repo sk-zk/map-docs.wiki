@@ -1,3 +1,7 @@
+A rectangular cuboid which marks the enclosed area as belonging to a specific city.
+
+The size along the X and Z axes is defined by the `width` and `height` properties; the size along the Y axis is fixed at 700 meters. The X and Z coordinates of the item's node set the center of the cuboid; the Y coordinate sets the position of the top face. The cuboid may be rotated along the Y axis (yaw), but not the other two.
+
 Item ID: 0x0C (12)  
 Item file: base
 
@@ -30,7 +34,7 @@ Unit name of the city, as defined in <code>/def/city.sii</code>.
 <strong><code>float width</code></strong><br>
 <strong><code>float height</code></strong>
 </td><td>
-Width and height of the area in meters.
+Width (X axis) and height (Z axis) of the cuboid in meters.
 </td></tr>
 
 <tr><td>
