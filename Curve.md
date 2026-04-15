@@ -15,20 +15,14 @@ Item file: aux
 <p>See [[k-DOP item|k‐DOP-item]].</p>
 
 <p>Flags:<br>
-<!--
 Bit 0: Water reflection<br>
-Bit 1: Ignore cut planes  <br>
-Bit 2: No collision  <br>
-Bit 3: Invert geometry  <br>
-Bit 4: Stepped geometry  <br>
-Bit 5: Perlin noise  <br>
-Bit 6: No shadows  <br>
-Bit 7: No mirror reflection  <br>
-Bits 16-19: Color variant, 1-indexed. 0 means the curve doesn't have any<br>
-Bit 20: Low detail  <br>
-Bit 21: Use linear path  <br>
+Bit 1: Ignore cut planes<br>
+Bit 2: No collision<br>
+Bit 6: No shadows<br>
+Bit 7: No mirror reflection<br>
+Bit 20: Low detail<br>
+Bit 21: Use linear path<br>
 Bit 22: Detail vegetation
--->
 </p>
 </td></tr>
 
