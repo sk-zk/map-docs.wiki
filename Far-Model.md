@@ -41,9 +41,8 @@ Bit 2: Far shadows
 <strong><code>u32 model_count</code></strong>
 </td>
 <td>
-Amount of models. It appears that, as of 1.46 (map version 896), there is no longer a limit on how many models you can add to one Far Model item.
-
-If "Use map items" is true, this field is 0.
+<p>Amount of models. It appears that, as of 1.46 (map version 896), there is no longer a limit on how many models you can add to one Far Model item.</p>
+<p>If "Use map items" is true, this field is 0.</p>
 </td>
 </tr>
 
@@ -79,9 +78,8 @@ Scale of the model.
 <strong><code>u64&nbsp;child_uid</code>&nbsp;<b>(repeated)</b>&nbsp;</strong>
 </td>
 <td>
-UIDs of referenced map items parented by this Far Model.
-
-If "Use map items" is true, <code>children_count</code> is 0.
+<p>UIDs of referenced map items parented by this Far Model.</p>
+<p>If "Use map items" is true, <code>children_count</code> is 0.</p>
 </td>
 </tr>
 
