@@ -17,10 +17,12 @@ Item file: base
 See [[k-DOP item|k‐DOP-item]].  
 
 Flags:  
-Bits 0-2: Cutscene type.  
+Bits 0-3: Cutscene type.  
 &nbsp;&nbsp;&nbsp;&nbsp;0: Viewpoint  
 &nbsp;&nbsp;&nbsp;&nbsp;1: Game event  
 &nbsp;&nbsp;&nbsp;&nbsp;2: Map scene  
+&nbsp;&nbsp;&nbsp;&nbsp;3: Tourist board  
+&nbsp;&nbsp;&nbsp;&nbsp;4: Point of interest  
 Byte 1: [[DLC guard]]  
 Bit 28: Secret viewpoint  
 </td></tr>
