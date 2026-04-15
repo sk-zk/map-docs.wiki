@@ -50,7 +50,9 @@ Cached length of the item. The maximum length of a curve item is 1000 m.
 <tr><td>
 <strong><code>u32&nbsp;subcurve_use_mask</code></strong>
 </td><td>
-A bitmask defining which of the item's four subcurve slots are in use.
+A bitmask defining which of the item's four subcurve slots are in use. For example, if this value is set to 0b0011, it means that the following two subcurves occupy slots A (1) and B (2).
+
+Slot A must not be empty. The other three can be assigned freely, and holes are allowed.
 </td></tr>
 
 <tr><td>
