@@ -35,7 +35,7 @@ UID of the node of the item.
 <strong><code>float half_size_x</code><br>
 <code>float half_size_y</code></strong>
 </td><td>
-Width and height of the area in meters, divided by 2. 
+Width (X axis) and height (Z axis) of the area in meters, divided by 2. 
 </td></tr>
 
 <tr><td>
