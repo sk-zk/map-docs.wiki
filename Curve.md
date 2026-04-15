@@ -44,7 +44,7 @@ which other polyline items can be attached to.
 <tr><td>
 <strong><code>float length</code></strong>
 </td><td>
-Cached length of the segment. The maximum length of a curve segment is 1000 m.
+Cached length of the item. The maximum length of a curve item is 1000 m.
 </td></tr>
 
 <tr><td>
