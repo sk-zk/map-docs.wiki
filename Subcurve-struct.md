@@ -37,7 +37,7 @@ Bit 22: Detail vegetation
 <tr><td>
 <strong><code>u32 random_seed</code></strong>
 </td><td>
-Seed for vegetation etc.
+The seed for the RNG which determines the positions and models of randomizable elements, particularly vegetation.
 </td></tr>
 
 <tr><td>
@@ -50,7 +50,7 @@ this stretches the model; for others, it places its elements further apart.
 <tr><td>
 <strong><code>float scale</code></strong>
 </td><td>
-Scale of the model. Does not affect vegetation models.
+A scale factor which is applied to models equally on all three axes.
 </td></tr>
 
 <tr><td>
