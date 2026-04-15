@@ -1,3 +1,11 @@
+Defines a rectangular cuboid which modifies some rendering settings in the enclosed section of the map.
+
+The size along the X and Z axes is defined by the `width` and `height` properties; the center of this rectangle is set by the X and Z coordinates of the node.
+
+Along the Y axis, the cuboid is infinitely tall from the Y position of the node downwards. In other words, if the node is located at y=100, the camera is affected at y&nbsp;≤&nbsp;100 and unaffected at y&nbsp;>&nbsp;100.
+
+The cuboid may be rotated along the Y axis (yaw), but not the other two.
+
 Renamed from No Weather Area in 1.51.
 
 Item ID: 0x0B (11)  
@@ -24,7 +32,7 @@ Bit 0: No precipitation
 <strong><code>float half_size_x</code></strong><br>
 <strong><code>float half_size_y</code></strong>
 </td><td>
-Width and height of the area in meters, divided by 2.
+Width (X axis) and height (Z axis) of the cuboid in meters, divided by 2.
 </td></tr>
 
 <tr><td>
