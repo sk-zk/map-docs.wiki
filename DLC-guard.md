@@ -5,7 +5,7 @@ Current DLC guard values:
 * 2: Scandinavia
 * 3: France
 * 4: Italy
-* 5: France and Italy
+* 5: Italy and France
 * 6: Baltic
 * 7: Baltic and East
 * 8: Baltic and Scandinavia
@@ -14,7 +14,7 @@ Current DLC guard values:
 * 11: Iberia
 * 12: Iberia and France
 * 13: Russia *(shelved Heart of Russia DLC)*
-* 14: Baltic and Russia
+* 14: Russia and Baltic
 * 15: Krone
 * 16: West Balkans
 * 17: West Balkans and East
@@ -33,9 +33,9 @@ Current DLC guard values:
 * 3: New Mexico
 * 4: Oregon
 * 5: Washington
-* 6: Oregon and Washington
+* 6: Washington and Oregon
 * 7: Utah
-* 8: New Mexico and Utah
+* 8: Utah and New Mexico
 * 9: Idaho
 * 10: Idaho and Oregon
 * 11: Idaho and Utah
