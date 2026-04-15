@@ -46,7 +46,7 @@ UIDs of the backward and forward node.
 <tr><td>
 <strong><code>float length</code></strong>
 </td><td>
-Cached length of this segment; see [[Polyline item]].
+Cached length of this item; see [[Polyline item]].
 </td></tr>
 
 <tr><td>
