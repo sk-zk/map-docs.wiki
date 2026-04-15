@@ -44,9 +44,9 @@ Current DLC guard values:
 * 14: Colorado and New Mexico
 * 15: Colorado and Utah
 * 16: Wyoming
-* 17: Colorado and Wyoming
-* 18: Idaho and Wyoming
-* 19: Utah and Wyoming
+* 17: Wyoming and Colorado
+* 18: Wyoming and Idaho 
+* 19: Wyoming and Utah
 * 20: Texas
 * 21: Texas and New Mexico
 * 22: Montana
@@ -77,3 +77,11 @@ Current DLC guard values:
 * 47: Louisiana
 * 48: Louisiana and Arkansas
 * 49: Louisiana and Texas
+* 50: Illinois
+* 51: Illinois and Iowa
+* 52: Illinois and Missouri
+* 53: South Dakota
+* 54: South Dakota and Iowa
+* 55: South Dakota and Montana
+* 56: South Dakota and Nebraska
+* 57: South Dakota and Wyoming
