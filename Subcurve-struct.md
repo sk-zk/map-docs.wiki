@@ -73,7 +73,7 @@ UV rotation of the terrain texture.
 <strong><code>token last_part</code></strong><br>
 <strong><code>token&nbsp;center_part_variation</code></strong>
 </td><td>
-Unit names of the first part, last part and center part.
+Names of the first part, last part and center part.
 </td></tr>
 
 <tr><td>
