@@ -1,4 +1,5 @@
 **[[Map format|Home]]**
+* [[Changelog|Map-format-changelog]]
 * [[.mbd|mbd]]
 * <details>
   <summary>[[.base/.aux/.snd|base, aux and snd]]</summary>
