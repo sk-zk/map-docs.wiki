@@ -1,3 +1,5 @@
+A plane or series of planes which block map items from being rendered if the plane is between the camera and the item.
+
 Item ID: 0x08 (8)  
 Item file: base
 
