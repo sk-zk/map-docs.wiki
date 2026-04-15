@@ -32,7 +32,7 @@ Bit 2: Far shadows
 <code>float half_size_y</code></strong>
 </td>
 <td>
-<p>Width and height of the area, in meters, in which the models will be visible, divided by 2.</p>
+<p>Width (X axis) and height (Z axis) of the area, in meters, in which the models will be visible, divided by 2.</p>
 </td>
 </tr>
 
