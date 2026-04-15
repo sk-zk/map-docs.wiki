@@ -4,6 +4,9 @@ Changes to the map format that are known to me, starting with 900&rarr;901.
 ### [[City]]
 * City areas are no longer infinitely tall, instead having a fixed Y-axis depth of 700 meters.
 
+### [[Curve]]
+* Curve items have been reworked to allow up to four curve schemes to be placed by one item.
+
 ## 906 (1.58)
 ### [[Sign]]
 * Sign items gain the ability to override sign board properties.
