@@ -4,6 +4,12 @@ Changes to the map format that are known to me, starting with 900&rarr;901.
 ### [[Curve]]
 * Curve items have been reworked to allow up to four curve schemes to be placed by one item.
 
+### [[Cutscene]]
+* There are two new cutscene types, "Tourist board" and "Point of interest".
+
+### [[DLC guard]]
+* DLC guard values for Illinois and South Dakota (ATS) have been added.
+
 ## 906 (1.58)
 ### [[Sign]]
 * Sign items gain the ability to override sign board properties.
