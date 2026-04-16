@@ -17,7 +17,7 @@ Item file: base
 See [[k-DOP item|k‐DOP-item]].  
 
 Flags:  
-Bits 0-3: Cutscene type.  
+Bits 0-3: Cutscene type  
 &nbsp;&nbsp;&nbsp;&nbsp;0: Viewpoint  
 &nbsp;&nbsp;&nbsp;&nbsp;1: Game event  
 &nbsp;&nbsp;&nbsp;&nbsp;2: Map scene  
