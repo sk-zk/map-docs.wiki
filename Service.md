@@ -51,7 +51,7 @@ The UID of the prefab this item is linked to.
 <strong><code>u32 node_count</code></strong><br>
 <strong><code>array_u64 node_uids</code></strong>
 </td><td>
-?
+If this service item represents a truck dealer, this array contains UIDs of nodes which correspond to the trailer spawn points of the prefab descriptor. Otherwise, this array is empty.
 </td>
 </tr>
 
