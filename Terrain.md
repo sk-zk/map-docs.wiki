@@ -91,7 +91,7 @@ The seed used for placing vegetation.
 <strong><code>token railing</code></strong><br>
 <strong><code>s16 railing_offset</code></strong>
 </td><td>
-Railing model and its offset, multiplied by 100. This is <strong>repeated three times</strong>, since there are three models.
+Railing model and its offset in meters, stored as fixed point number with factor 1/100. This is <strong>repeated three times</strong> because there are three models.
 </td></tr>
 
 <tr><td colspan="2">
@@ -101,7 +101,7 @@ Railing model and its offset, multiplied by 100. This is <strong>repeated three 
 <tr><td>
 <strong><code>u16 right_terrain_size</code></strong>
 </td><td>
-Terrain size, multiplied by 10. The maximum size is 6500.
+Terrain size in meters. Stored as fixed point number with factor 1/10. The maximum size is 6500 m.
 </td></tr>
 
 <tr><td>
@@ -131,7 +131,7 @@ Three vegetation structs, see [[Vegetation struct]].
 <strong><code>u16 right_dvdm</code></strong><br>
 <strong><code>u16 right_dvd</code></strong>
 </td><td>
-No Detail Vegetation From and To settings, multiplied by 10.
+No Detail Vegetation From and To settings. Stored as fixed point number with factor 1/10.
 </td></tr>
 
 <tr><td colspan="2">
