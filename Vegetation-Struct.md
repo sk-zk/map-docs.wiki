@@ -18,13 +18,13 @@ Unit name of the vegetation type.
 <tr><td>
 <strong><code>u16 density</code></strong>
 </td><td>
-Density of the vegetation, multiplied by 10.
+Density of the vegetation. Stored as fixed point number with factor 1/10.
 </td></tr>
 
 <tr><td>
 <strong><code>u8 hi_poly_distance</code></strong>
 </td><td>
-Cutoff point for high poly models, multiplied by 10.
+Cutoff point for high poly models, in meters. Stored as fixed point number with factor 1/10.
 </td></tr>
 
 <tr><td>
@@ -47,7 +47,7 @@ Scale of vegetation models.
 <strong><code>u16 start</code></strong><br>
 <strong><code>u16 end</code></strong>
 </td><td>
-Where vegetation starts and stops being placed, multiplied by 10.
+Where vegetation starts and stops being placed, in meters. Stored as fixed point number with factor 1/10.
 </td></tr>
 
 </table>
