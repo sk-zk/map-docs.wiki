@@ -1,6 +1,6 @@
 Obsolete item for making pedestrians move along a path.
 
-Walkers have been deprecated in 1.36 and replaced with [[Movers|Mover]], but,
+Walkers have been [deprecated in 1.36](https://modding.scssoft.com/wiki/Games/ETS2/Modding_guides/1.36#Automatic_Walker-%3EMover_Conversion) and replaced with [[Movers|Mover]], but,
 despite no longer being used in `europe.mbd`, are still functional as of 1.50.
 Adding `sub_mode_types[]: 28` to `editor_data.sii` re-enables the ability to
 place Walker items.
