@@ -44,9 +44,8 @@ Look and variant of the model.
 <strong><code>u8 board count</code></strong><br>
 <strong><code>array_struct sign_boards</code></strong>
 </td><td>
-For legacy navigation signs: boards on the sign.
-
-To the best of my knowledge, there are either 0 or 3 entries, even if the sign has 1 or 2 boards.  
+<p>For legacy navigation signs: boards on the sign.</p>
+<p>To the best of my knowledge, there are either 0 or 3 entries, even if the sign has 1 or 2 boards.</p>
 
 <table>
 
