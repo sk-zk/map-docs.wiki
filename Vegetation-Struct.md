@@ -22,7 +22,7 @@ Density of the vegetation. Stored as fixed point number with factor 1/10.
 </td></tr>
 
 <tr><td>
-<strong><code>u8 hi_poly_distance</code></strong>
+<strong><code>u8&nbsp;hi_poly_distance</code></strong>
 </td><td>
 Cutoff point for high poly models, in meters. Stored as fixed point number with factor 1/10.
 </td></tr>
