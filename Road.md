@@ -153,7 +153,7 @@ Unit names of the railings, as defined in <code>/def/world/railing.sii</code>, a
 <strong><code>s32 right_road_height</code></strong><br>
 <strong><code>s32 left_road_height</code></strong>
 </td><td>
-<p>Road height offsets, multiplied by 100.</p>
+<p>Road height offsets. Stored as fixed point number with factor 1/100.</p>
 <p>For single carriageways, the left offset only affects the left terrain.</p>
 </td></tr>
 
@@ -198,14 +198,15 @@ Road overlay.
 <strong><code>s16 right_model_offset</code></strong><br>
 <strong><code>s16 right_model_dist</code></strong>
 </td><td>
-<p>Unit names of the models as defined in <code>/def/world/sign.sii</code>, their offsets multiplied by 100, and their distances multiplied by 100.</p>
+<p>Unit names of the models as defined in <code>/def/world/sign.sii</code>, their offsets, and their distances. The latter two are stored as fixed point number with factor 1/100.
+</p>
 <p><strong>Appears twice</strong> because there are two models per side.</p>
 </td></tr>
 
 <tr><td>
 <strong><code>u16 right_terrain_size</code></strong>
 </td><td>
-Terrain size multiplied by 10. Maximum size is 6500.
+Terrain size in meters. Stored as fixed point number with factor 1/10. The maximum size is 6500 m.
 </td></tr>
 
 <tr><td>
@@ -269,7 +270,7 @@ Vegetation type for the center.
 <tr><td>
 <strong><code>u16 center_veg_density</code></strong>
 </td><td>
-Vegetation density, multiplied by 10.
+Vegetation density. Stored as fixed point number with factor 1/10.
 </td></tr>
 
 <tr><td>
@@ -281,7 +282,7 @@ Scale of vegetation models. See [[Vegetation struct]] for possible values.
 <tr><td>
 <strong><code>u8 center_veg_offset</code></strong>
 </td><td>
-Offset from the road, multiplied by 10.
+Offset from the road in meters. Stored as fixed point number with factor 1/10.
 </td></tr>
 
 <tr><td>
@@ -290,7 +291,7 @@ Offset from the road, multiplied by 10.
 <strong><code>u16 left_dvd</code></strong><br>
 <strong><code>u16 right_dvd</code></strong>
 </td><td>
-No Detail Vegetation From and To settings, multiplied by 10.
+No Detail Vegetation From and To settings. Stored as fixed point number with factor 1/10.
 </td></tr>
 
 <tr><td>
