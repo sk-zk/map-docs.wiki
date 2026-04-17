@@ -17,7 +17,7 @@ The UID of the node.
 <tr><td>
 <strong><code>fixed3 position</code></strong>
 </td><td>
-The position of the node (global, not relative to the sector) multiplied by 256. 
+The position of the node (global, not relative to the sector). Stored as fixed point number with factor 1/256.
 </td></tr>
 
 <tr><td>
