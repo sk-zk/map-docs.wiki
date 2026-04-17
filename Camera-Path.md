@@ -53,7 +53,7 @@ are referenced here.
 <strong><code>array_struct&nbsp;keyframe_states</code></strong>
 </td><td>
 
-Keyframes of the path; one per node. The keyframe struct looks as follows (<code>edit_save_text</code> does not write any names for them):
+Keyframes of the path; one per node. The keyframe struct looks as follows (<code>edit_save_text</code> does not output the names of its fields):
 
 <table>
 
