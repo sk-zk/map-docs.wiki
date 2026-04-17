@@ -32,7 +32,7 @@ Sectors have flags apparently, but no sector in <code>europe.mbd</code> currentl
 <tr><td>
 <strong><code>token climate_profile</code></strong>
 </td><td>
-Climate profile to use for this sector, as defined in <code>/def/climate.sii</code>. Default value is <code>default</code>.
+Climate profile to use for this sector, as defined in <code>/def/climate.sii</code>. The default value is <code>default</code>.
 </td></tr>
 
 </table>
