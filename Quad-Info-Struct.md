@@ -84,7 +84,10 @@ Top right color.
 Vegetation type override. This nibble is split once again into two values:  
 Bit 0: No detail vegetation (bool)  
 Bit 1-3: Vegetation type.  
-Normal = 0; No vegetation = 1; Low poly vegetation = 2; High poly vegetation = 3.
+&nbsp;&nbsp;&nbsp;&nbsp;0: Normal
+&nbsp;&nbsp;&nbsp;&nbsp;1: No vegetation
+&nbsp;&nbsp;&nbsp;&nbsp;2: Low poly vegetation
+&nbsp;&nbsp;&nbsp;&nbsp;3: High poly vegetation
 
 </td></tr>
 
