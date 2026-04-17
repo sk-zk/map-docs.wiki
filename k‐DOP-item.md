@@ -1,4 +1,4 @@
-Each map item begins with a `kdop_item` defining its type, UID, and bounding box, as well as holding various flags.
+Each map item begins with a `kdop_item` defining its type, UID, and bounding box, and item-specific flags.
 
 <table>
 
@@ -34,7 +34,7 @@ Despite the semantics, this is the main flag field for every item type, with eac
 <tr><td>
 <strong><code>u8 view_dist</code></strong>
 </td><td>
-View distance of the item in meters, divided by 10. Default is 400 m. The maximum the game will let you use is 1500 m.
+View distance of the item in meters. Stored as fixed point number with factor 1/10. The default value is 400 m. The maximum the game will let you use is 1500 m.
 </td></tr>
 
 </table>
