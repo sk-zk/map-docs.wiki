@@ -19,7 +19,7 @@ Item file: base
 <p>Flags:<br>
 Bit 0: One side only<br> 
 Bit 1: Rotated limits<br> 
-Byte 2: Start node angle as sbyte; divided by 3; must be between -180° and 180°.<br>
+Byte 2: Start node angle as fixed point sbyte with factor 1/3; must be between -180° and 180°.<br>
 Byte 3: End node angle; same as above.<br>
 </p>
 <tr><td>
