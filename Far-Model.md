@@ -64,7 +64,7 @@ Unit name of the model, as defined in <code>/def/world/far_model.sii</code>.
 <strong><code>float3 scale</code></strong>
 </td>
 <td>
-Scale of the model.
+Relative scale of the model.
 </td>
 </tr>
 
