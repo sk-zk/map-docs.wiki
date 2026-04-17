@@ -57,8 +57,7 @@ UID of the node of this item.
 <strong><code>u32 rnd_seed</code></strong>
 </td><td>
 The seed for the RNG which determines which vegetation models
-to place. The position of the models does not appear to be
-affected by this.
+to place. The positions of the models are not affected by this.
 </td></tr>
 
 <tr><td>
