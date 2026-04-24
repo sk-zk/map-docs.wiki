@@ -1,6 +1,6 @@
 Generates terrain from a Bézier surface with 4×4 control points.
 
-Item ID: 0x27 (39)  
+[[Item ID|Item type IDs]]: 0x27 (39)  
 Item file: aux
 
 ## Structure
