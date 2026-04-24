@@ -1,6 +1,6 @@
 A prefab slave item which is placed for the `BusStation` spawn point type of a [[prefab]] model.
 
-Item ID: 0x25 (37)  
+[[Item ID|Item type IDs]]: 0x25 (37)  
 Item file: base
 
 ## Structure
