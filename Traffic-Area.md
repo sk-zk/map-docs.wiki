@@ -1,4 +1,4 @@
-Item ID: 0x26 (38)  
+[[Item ID|Item type IDs]]: 0x26 (38)  
 Item file: base
 
 ## Structure
