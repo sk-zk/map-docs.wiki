@@ -44,12 +44,11 @@ UIDs of nodes which represent the prefab's spawn points.
 </td><td>
 <p>A flag field for each spawn point.</p>
 <p>
-Bits 0-3: The spawn point type.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;1: Parking spot (easy)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;2: Parking spot (medium)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;3: Parking spot (difficult)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;4: Trailer spawn point<br>
-&nbsp;&nbsp;&nbsp;&nbsp;5: Load point(?)<br>
+Bits 0-2: Unload difficulty.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;1: Easy<br>
+&nbsp;&nbsp;&nbsp;&nbsp;2: Medium<br>
+&nbsp;&nbsp;&nbsp;&nbsp;3: Hard<br>
+Bit 3: Unload point (0) or load point (1)<br>
 Bits 4-7: Trailer length from 14 m (0000) to 28 m (1110). 1111 means unlimited.<br>
 Bits 16-19: Trailer type.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;0: Any trailer<br>
