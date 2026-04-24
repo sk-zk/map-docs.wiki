@@ -1,6 +1,6 @@
 A prefab slave item which is placed for the `GasStation` spawn point type of a [[prefab]] model.
 
-Item ID: 0x23 (35)  
+[[Item ID|Item type IDs]]: 0x23 (35)  
 Item file: base
 
 ## Structure
