@@ -49,12 +49,31 @@ UIDs of the nodes of this item.
 <strong><code>u32 rules_count</code></strong><br>
 <strong><code>array_struct rules</code></strong><br>
 </td><td>
+See [[Trajectory rule struct]].
 </td></tr>
 
 <tr><td>
 <strong><code>u32 checkpoints_count</code></strong><br>
 <strong><code>array_struct checkpoints</code></strong><br>
 </td><td>
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>token checkpoint_item_route</code></strong>
+</td><td>
+</td></tr>
+
+<tr><td>
+<strong><code>token checkpoint_item_token</code></strong>
+</td><td>
+</td></tr>
+
+</table>
 </td></tr>
 
 <tr><td>
