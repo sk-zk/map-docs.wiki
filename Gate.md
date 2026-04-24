@@ -1,4 +1,4 @@
-Item ID: 0x31 (49)  
+[[Item ID|Item type IDs]]: 0x31 (49)  
 Item file: aux
 
 ## Structure
