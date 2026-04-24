@@ -1,4 +1,4 @@
-Item ID: 0x2D (45)  
+[[Item ID|Item type IDs]]: 0x2D (45)  
 Item file: aux
 
 ## Structure
