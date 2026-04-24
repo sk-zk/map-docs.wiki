@@ -2,7 +2,7 @@ A relic from previous SCS games. According to [their wiki](https://modding.scsso
 
 As of 1.47, this item has finally been removed from the drop-down menu in the editor. Previously, it was possible to add Hinge items to the map, but attempting to open their property dialog would cause the editor to crash.
 
-Item ID: 0x0D (13)  
+[[Item ID|Item type IDs]]: 0x0D (13)  
 Item file: aux
 
 ## Structure
