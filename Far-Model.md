@@ -2,7 +2,7 @@ Defines a rectangular area in which, if the camera is inside it, the view distan
 
 Child items can be either dedicated models defined in <code>/def/world/far_model.sii</code> or regular map items. In the latter case, item types that can be parented by a Far Model are [[Bezier Patch]], [[Buildings]], [[Curve]], [[Model]], and [[Terrain]].
 
-Item ID: 0x2B (43)  
+[[Item ID|Item type IDs]]: 0x2B (43)  
 Item file: aux
 
 ## Structure
