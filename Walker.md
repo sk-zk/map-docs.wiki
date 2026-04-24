@@ -5,7 +5,7 @@ despite no longer being used in `europe.mbd`, are still functional as of 1.50.
 Adding `sub_mode_types[]: 28` to `editor_data.sii` re-enables the ability to
 place Walker items.
 
-Item ID: 0x1C (28)  
+[[Item ID|Item type IDs]]: 0x1C (28)  
 Item file: aux
 
 ## Structure
