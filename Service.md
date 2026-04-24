@@ -2,7 +2,7 @@ A prefab slave item which is placed for several spawn point types of a [[prefab]
 
 This item can also be placed by itself, but it will always appear as a gas station trigger regardless of the actual spawn point type set.
 
-Item ID: 0x07 (7)  
+[[Item ID|Item type IDs]]: 0x07 (7)  
 Item file: base
 
 ## Structure
