@@ -8,7 +8,7 @@ The cuboid may be rotated along the Y axis (yaw), but not the other two.
 
 Renamed from No Weather Area in 1.51.
 
-Item ID: 0x0B (11)  
+[[Item ID|Item type IDs]]: 0x0B (11)  
 Item file: aux
 
 ## Structure
