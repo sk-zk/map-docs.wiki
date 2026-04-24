@@ -1,6 +1,6 @@
 A prefab slave item which is placed for the `GaragePoint` and `BuyPoint` spawn point types of a [[prefab]] model.
 
-Item ID: 0x16 (22)  
+[[Item ID|Item type IDs]]: 0x16 (22)  
 Item file: base
 
 ## Structure
