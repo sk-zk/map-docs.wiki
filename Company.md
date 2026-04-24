@@ -1,6 +1,6 @@
 A prefab slave item for company [[prefabs|Prefab]].
 
-Item ID: 0x06 (6)  
+[[Item ID|Item type IDs]]: 0x06 (6)  
 Item file: base
 
 ## Structure
