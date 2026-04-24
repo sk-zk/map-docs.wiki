@@ -6,7 +6,7 @@ An equally pointless empty compound can be created by adding `sub_mode_types[]: 
 
 A compound which contains a .base item will crash the game.
 
-Item ID: 0x28 (40)  
+[[Item ID|Item type IDs]]: 0x28 (40)  
 Item file: aux
 
 ## Structure
