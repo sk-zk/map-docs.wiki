@@ -1,6 +1,6 @@
 Standalone terrain.
 
-Item ID: 0x01 (1)  
+[[Item ID|Item type IDs]]: 0x01 (1)  
 Item file: aux
 
 ## Structure
