@@ -1,6 +1,6 @@
 Obsolete item.
 
-Item ID: 0x0F (15)  
+[[Item ID|Item type IDs]]: 0x0F (15)  
 Item file: aux
 
 ## Structure
