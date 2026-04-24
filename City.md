@@ -2,7 +2,7 @@ Defines a rectangular area which marks the enclosed section of the map as belong
 
 The size along the X and Z axes is defined by the `width` and `height` properties; the size along the Y axis is infinite. The X and Z coordinates of the item's node set the center of the area. The area may be rotated along the Y axis (yaw).
 
-Item ID: 0x0C (12)  
+[[Item ID|Item type IDs]]: 0x0C (12)  
 Item file: base
 
 ## Structure
