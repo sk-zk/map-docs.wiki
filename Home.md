@@ -7,7 +7,7 @@ Updated for [[map format version]] **907** (game version **1.59&ndash;1.61**). C
 ## Overview
 
 ### [[.mbd|mbd]]
-The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It defines various global settings such as the scale of the map.
+The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It defines the scale and the preview mode start position of the map.
 
 ### Sectors
 The content of a map is divided into a grid of individual sectors with a size of 4000×4000 units (1 unit = 1 meter). Sector files are stored in a subdirectory with the same name as the .mbd file.
