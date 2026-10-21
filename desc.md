@@ -12,7 +12,7 @@ The .desc file of a sector. Note that this is the only file which does not conta
 <tr><td>
 <strong><code>u32&nbsp;sector_desc_version</code></strong>
 </td><td>
-Currently 2.
+Set to 3 as of 1.61.
 </td></tr>
 
 <tr><td>
@@ -33,6 +33,12 @@ Sectors have flags apparently, but no sector in <code>europe.mbd</code> currentl
 <strong><code>token climate_profile</code></strong>
 </td><td>
 Climate profile to use for this sector, as defined in <code>/def/climate.sii</code>. The default value is <code>default</code>.
+</td></tr>
+
+<tr><td>
+<strong><code>token reflection_cube</code></strong>
+</td><td>
+?
 </td></tr>
 
 </table>
