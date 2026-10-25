@@ -20,7 +20,7 @@ Set to 3 as of 1.61.
 <strong><code>fixed2 max_boundary</code></strong><br>
 </td><td>
 Not sure what these are meant to be. Has something to do with items sticking out the edges of the sector bounds, I think.<br>
-Default values are (0,0) and (4000,4000).
+Default values are (0, 0) and (4000, 4000).
 </td></tr>
 
 <tr><td>
