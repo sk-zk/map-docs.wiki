@@ -2,7 +2,7 @@ The map format version for recent versions of ETS2 and ATS.
 
 |Game version|Map version|desc version|
 |---|---|---|
-|1.61&ndash;1.62 beta|907|3|
+|1.61&ndash;1.62|907|3|
 |1.59&ndash;1.60|907|2|
 |1.58|906|2|
 |1.57|905|2|
