@@ -1,5 +1,9 @@
 Changes to the map format that are known to me, starting with 900&rarr;901.
 
+## 907 (1.62)
+### [[DLC guard]]
+* DLC guard values for Iceland (ETS2) have been added.
+
 ## 907 (1.61)
 ### [[.desc|desc]]
 * The main version did not change, but the .desc version changed from 2 to 3. There is one new field, `reflection_cube`.
