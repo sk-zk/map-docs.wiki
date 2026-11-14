@@ -15,22 +15,23 @@ The item has a base part and a data part.
 <p>See [[k-DOP item|k‐DOP-item]].</p>
 
 <p>Flags:<br>
-Bit 0: Tunnel   <br> 
-Bit 1: Custom semaphores    <br>
-Bit 2: No collision    <br>
-Bit 5: Secret  <br>
-Bit 6: Merge roads  <br>
-Bit 16: No boundary    <br>
-Bit 17: Hide in UI map    <br>
-Bit 18: State border (unused)  <br>
-Bit 21: No activation  <br>
-Bit 22: Left hand traffic  <br>
-Bit 23: No detail vegetation  <br>
-Bit 24: Water reflection  <br>
-Bit 25: Ferry entrance  <br>
-Bit 26: Ignore cut planes  <br>
-Bit 27: No AI vehicles  <br>
-Bit 29: Low poly vegetation  <br>
+Bit 0: Tunnel<br>
+Bit 1: Custom semaphores<br>
+Bit 2: No collision<br>
+Bit 5: Secret<br>
+Bit 6: Merge roads<br>
+Bit 16: No boundary<br>
+Bit 17: Hide in UI map<br>
+Bit 18: State border (unused)<br>
+Bit 19: Show semaphores<br>
+Bit 21: No activation<br>
+Bit 22: Left hand traffic<br>
+Bit 23: No detail vegetation<br>
+Bit 24: Water reflection<br>
+Bit 25: Ferry entrance<br>
+Bit 26: Ignore cut planes<br>
+Bit 27: No AI vehicles<br>
+Bit 29: Low poly vegetation<br>
 Bit 30: No terrain shadows
 </p>
 </td></tr>
@@ -121,7 +122,7 @@ Terrain coefficient.
 <tr><td>
 <strong><code>token&nbsp;semaphores</code></strong>
 </td><td>
-Semaphore profile for this prefab.
+The semaphore profile to apply for this prefab.
 </td></tr>
 
 </table>
