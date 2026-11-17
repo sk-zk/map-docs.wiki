@@ -292,7 +292,7 @@ Offset from the road in meters. Stored as fixed point number with factor 1/10.
 <strong><code>u16 left_dvd</code></strong><br>
 <strong><code>u16 right_dvd</code></strong>
 </td><td>
-No Detail Vegetation From and To settings. Stored as fixed point number with factor 1/10.
+The start and end of the band, in meters from the road, in which detail vegetation will be rendered. Stored as fixed point number with factor 1/10.
 </td></tr>
 
 <tr><td>
